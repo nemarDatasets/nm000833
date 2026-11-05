@@ -1,0 +1,12 @@
+{
+  "TaskName": "whitenoise",
+  "SamplingFrequency": 10.0,
+  "NIRSChannelCount": 44,
+  "NIRSSourceOptodeCount": 8,
+  "NIRSDetectorOptodeCount": 7,
+  "RecordingDuration": 485.6,
+  "RecordingType": "continuous",
+  "MiscChannelCount": 22,
+  "ManufacturersModelName": "HITACHI4000/7000 HB",
+  "Manufacturer": "Hitachi"
+}
