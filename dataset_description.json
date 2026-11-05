@@ -14,7 +14,7 @@
   "GeneratedBy": [
     {
       "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
-      "Version": "ca02b73ce3",
+      "Version": "518b640682",
       "CodeURL": "https://github.com/bruAristimunha/ieeg-discovery-agent/tree/fnirs-bids/scripts/fnirs_bids",
       "Description": "Conversion of the public release to BIDS-NIRS for a private NEMAR copy"
     }
@@ -25,5 +25,6 @@
       "URL": "https://data.mendeley.com/datasets/c3sdcp2m5b"
     }
   ],
-  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1038/s41598-025-14774-7)."
+  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1038/s41598-025-14774-7).",
+  "DatasetVersion": "1.0.2"
 }

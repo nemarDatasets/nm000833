@@ -24,7 +24,7 @@ Task-based dynamic functional connectivity in infants after exposure to regular 
 - Not converted: 205 band-pass-filtered copies of the recordings (<code> a-b.mat = 0.0a-0.0b Hz, cropped, NIRS-KIT preprocessed), 214 .txt 22x22 connectivity matrices, and the Hitachi ETG-4000 csv exports (23 *_MES_Probe1.csv raw 695/830 nm data and 69 *_HBA/HBM_Probe1_{Oxy,Deoxy,Total}.csv Hb exports), whose headers carry personal identifiers.
 - Tasks (BIDS task labels): whitenoise.
 - Signal type (census): Hb concentration (table names/headers).
-- BIDS channel types in the converted files (channel count over all runs): {'NIRSCWHBO': 506, 'NIRSCWHBR': 506, 'MISC': 506}. channels.tsv units are n/a unless the SNIRF file states a dataUnit.
+- BIDS channel types in the converted files (channel count over all runs): {'NIRSCWHBO': 506, 'NIRSCWHBR': 506, 'MISC': 506}. channels.tsv units are n/a unless the SNIRF file states a dataUnit or the Data provenance section below gives the unit.
 
 ## Participants
 
@@ -36,14 +36,28 @@ Task-based dynamic functional connectivity in infants after exposure to regular 
 - NIRS-KIT-style MATLAB structs were written to SNIRF 1.1. Hemoglobin columns became processed channels (SNIRF dataType 99999 with dataTypeLabel HbO/HbR/HbT; BIDS types NIRSCWHBO/NIRSCWHBR, HbT as MISC); values are unchanged. Source/detector indices are decoded from the probe grid stored in the source struct (probe2d.probeSet: each channel lies between one source and one detector); no positions are stored (optodes n/a). Event codes from the marker (or Task) column became stim groups.
 - Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-file -> BIDS mapping is kept by the depositor and not included.
 - No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
-- 0 of 23 converted files open with mne.io.read_raw_snirf (MNE-Python).
+- 23 of 23 converted files open with mne.io.read_raw_snirf (MNE-Python).
 - Original files are not included under sourcedata/ in this copy (they keep acquisition dates and source folder names that this copy removes); they remain available from the source repository.
-- Notes from the readers: NIRS-KIT-style MATLAB struct (v5); fs from variable T (sampling period); probe wavelengths [695.0, 830.0] nm (hemoglobin-only source file) from source_file: Wave[nm]	695	830 (release: *_HB{A,M}_Probe1_{Oxy,Deoxy,Total}.csv and *_MES_Probe1.csv (UTF-16 Hitachi exports, "Measure Information" block)); source/detector of each channel from the struct probe2d.probeSet grid (optode codes -1xxx = 8 sources, -2xxx = 7 detectors, numbered in code order; channel 1000+k between its two optodes).
+- Notes from the readers: HbT channels are stored in a second SNIRF data block (/nirs/data2, same time vector); /nirs/data1 holds the other channels, because mne.io.read_raw_snirf reads only data1 and refuses HbT (dataset config hbt_separate_block: MNE read_raw_snirf reads data1 only and refuses HbT (fhbt); HbT kept losslessly in /nirs/data2); NIRS-KIT-style MATLAB struct (v5); fs from variable T (sampling period); hemoglobin values are in mM.mm (concentration x path length) as released (from the documented export convention of the software, not the dataset (https://github.com/hkwgc/open-potato (commit 06f4c58b9df9b30f58093c920136c62c880b572d) op/viewer/plot_view1.m:37; op/BlockFilter/FilterDef_MotionCheck.m:6 ; Sut)); SNIRF dataUnit left out because SNIRF/MNE have no such unit; channels.tsv units states it; probe wavelengths [695.0, 830.0] nm (hemoglobin-only source file) from stated by the data release (a release file (.csv) header (UTF-16, tab)); source/detector of each channel from the struct probe2d.probeSet grid (optode codes -1xxx = 8 sources, -2xxx = 7 detectors, numbered in code order; channel 1000+k between its two optodes).
+
+## Data provenance
+
+Acquisition facts that the recording files do not state, with where each value comes from. Confidence: stated (the release), paper (associated paper), device-spec (manufacturer specification of the named model), software-convention (documented export convention of the software that wrote the files), derived-from-data (a test on the data).
+
+| Fact | Value | Source | Quote | Confidence |
+|---|---|---|---|---|
+| Wavelengths (nm) | 695, 830 | a release file (.csv) header (UTF-16, tab) | Wave[nm] 695 830 | stated |
+| Hemoglobin unit | mM*mm | https://github.com/hkwgc/open-potato (commit 06f4c58b9df9b30f58093c920136c62c880b572d) op/viewer/plot_view1.m:37; op/BlockFilter/FilterDef_MotionCheck.m:6 ; ... | plttyp{2}='dCHb [mM mm]'; / "...they set a flag when a difference of amplitude between two consecutive samples was higher than 0.1 mmol mm." // the detected optical density data were converted into the product of hemoglobin concentration change and optical path length, which we define as ΔCO2H | software-convention |
+| Sampling frequency (Hz) | 10 | a release file (.csv) header | Sampling Period[s] 0.1 | stated |
+| Device | Hitachi ETG-one (paper); exports are Hitachi ETG csv (File Version 6.07, Mode... | PMC12340116 (doi:10.1038/s41598-025-14774-7, probable link) | The fNIRS signals were acquired using a multichannel fNIRS system (ETG-one, Hitachi) with two wavelengths (695 and 830 nm) and a sampling rate of 10 Hz. | paper |
+| Channel layout | 3x5 probe, 8 sources + 7 detectors, 22 channels | PMC12340116 | The panel consists of a total of 8 source probes and 7 receiving probes | paper |
+
+- Flag: Hemoglobin unit not stated by the release or its paper; the value comes from the device specification, a software convention or a test on the data (see Confidence), not from the dataset.
+- Hemoglobin values are in mM.mm (concentration change x optical path length), as released. SNIRF has no dataUnit for this, so the SNIRF files carry none and mne.io.read_raw_snirf reads the values unscaled; channels.tsv states mM.mm. To get a concentration change, divide by the path length (source-detector distance x DPF): Hitachi ETG Hb exports carry no unit line; the vendor convention (Hitachi POTATo platform + Hitachi-author papers) is mM*mm (concentration change x unknown optical path length). Magnitude is consistent (median |x| ~0.05-0.3) but cannot by itself separate mM*mm from uM. Not convertible to M without a path length. derived-from-data test (fu2, 5 Nov): mendeley_c3sdcp2m5b 11.mat (NIRS-KIT struct, system "HITACHI4000/7000 HB") oxyData vs 11_HBM_Probe1_Oxy.csv (Hitachi export) -> shape 4857x22 both, max|diff| = 0.0, median ratio 1.0: NIRS-KIT copies the Hitachi Hb values unscaled. Paper PMC12340116 states no unit..
+- Wavelengths (nm): per-channel actual wavelengths in "Wave Length" line, e.g. CH1(702.1) CH1(826.5); paper agrees
 
 ## Known issues
 
-- 23 of 23 converted files do not open with mne.io.read_raw_snirf (MNE-Python): HbT (or another processed type) is in the main SNIRF data block and mne.io.read_raw_snirf reads only optical density or HbO/HbR there (the BIDS validator accepts them).
-- The release does not state the unit of the HbO/HbR/HbT values: channels.tsv gives units n/a and the values are stored as released (their magnitudes alone do not identify the unit).
 - 14 recordings of this copy (sub-A3, sub-07, sub-08, sub-11, sub-12, sub-13, sub-16, sub-17 acq-TASK, sub-18, sub-25, sub-28, sub-29, sub-30 acq-STIM, sub-39) also appear, as their 0.01-0.08 Hz band-pass version, in Mendeley dataset ts9bgxht4z (source id mendeley_ts9bgxht4z, same depositor, converted as a separate copy; there labelled sub-03, sub-07, sub-08, sub-11, sub-12, sub-13, sub-16, sub-17, sub-18, sub-25, sub-28, sub-29, sub-30, sub-39). Do not pool the two copies as different infants.
 
 ## Optode positions
