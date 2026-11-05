@@ -1,0 +1,119 @@
+{
+ "id": "mendeley_c3sdcp2m5b",
+ "qc_version": "qc-1",
+ "tree": "/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/work/mendeley_c3sdcp2m5b/bids",
+ "n_recordings": 23,
+ "n_read": 23,
+ "read_errors": [],
+ "by_type": {
+  "hbo": {
+   "recordings": 23,
+   "verdict": "NOT_STATED",
+   "verdict_counts": {
+    "NOT_STATED": 23
+   },
+   "reasons": {
+    "unit as released, not stated": 23
+   },
+   "units_channels_tsv": {
+    "n/a": 506
+   },
+   "units_snirf": {
+    "none": 506
+   },
+   "median_channel_sd_p50": 0.296558,
+   "median_channel_sd_range": [
+    0.15012,
+    5.42014
+   ],
+   "median_level_p50": -0.0316531,
+   "magnitude_suggests": {
+    "uM": 23
+   },
+   "flag_examples": []
+  },
+  "hbr": {
+   "recordings": 23,
+   "verdict": "NOT_STATED",
+   "verdict_counts": {
+    "NOT_STATED": 23
+   },
+   "reasons": {
+    "unit as released, not stated": 23
+   },
+   "units_channels_tsv": {
+    "n/a": 506
+   },
+   "units_snirf": {
+    "none": 506
+   },
+   "median_channel_sd_p50": 0.222992,
+   "median_channel_sd_range": [
+    0.0914998,
+    2.16513
+   ],
+   "median_level_p50": -0.033268,
+   "magnitude_suggests": {
+    "uM": 23
+   },
+   "flag_examples": []
+  },
+  "hbt": {
+   "recordings": 23,
+   "verdict": "NOT_STATED",
+   "verdict_counts": {
+    "NOT_STATED": 23
+   },
+   "reasons": {
+    "unit as released, not stated": 23
+   },
+   "units_channels_tsv": {
+    "n/a": 506
+   },
+   "units_snirf": {
+    "none": 506
+   },
+   "median_channel_sd_p50": 0.494854,
+   "median_channel_sd_range": [
+    0.1452,
+    7.3379
+   ],
+   "median_level_p50": -0.107391,
+   "magnitude_suggests": {
+    "uM": 23
+   },
+   "flag_examples": []
+  }
+ },
+ "sampling": {
+  "sfreq_sidecar": {
+   "10.0": 23
+  },
+  "n_mismatch_gt1pct": 0,
+  "max_rel_err": 0.0,
+  "time_unit": {
+   "s": 23
+  },
+  "n_time_not_increasing": 0,
+  "n_time_gaps": 0,
+  "n_duration_mismatch": 0,
+  "examples": []
+ },
+ "events": {
+  "recordings_with_events_tsv": 22,
+  "events_total": 213,
+  "n_nonnumeric_onset": 0,
+  "n_before_start": 0,
+  "n_after_end": 0,
+  "n_end_after_recording": 0,
+  "recordings_units_suspect": {},
+  "examples_outside": []
+ },
+ "problems": [
+  "hbo: unit as released, not stated (magnitudes suggest uM)",
+  "hbr: unit as released, not stated (magnitudes suggest uM)",
+  "hbt: unit as released, not stated (magnitudes suggest uM)"
+ ],
+ "verdict": "NOT_STATED",
+ "seconds": 2.2
+}

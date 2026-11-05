@@ -1,0 +1,7 @@
+1.0.1
+  - sourcedata/ added: the original release files exactly as downloaded (489 files, 487,079,650 bytes; 46 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (sourcedata/README).
+  - code/ added: converter snapshot ca02b73ce3, dataset config, census inputs, run.sh, gate/QC scripts, review and gate reports.
+  - code/qc/ added: unit check NOT_STATED (hbo: unit as released, not stated (magnitudes suggest uM); hbr: unit as released, not stated (magnitudes suggest uM); hbt: unit as released, not stated (magnitudes suggest uM)); channel layout CONSISTENT, 0 outlier recordings.
+
+1.0.0
+  - Initial private NEMAR copy.

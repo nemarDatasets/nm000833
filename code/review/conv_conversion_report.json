@@ -1,0 +1,1199 @@
+{
+  "id": "mendeley_c3sdcp2m5b",
+  "cid": "mendeley:c3sdcp2m5b",
+  "format": "table",
+  "formats_seen": {
+    "table": 23,
+    "duplicates_by_fingerprint": 0
+  },
+  "n_selected": 23,
+  "recordings": [
+    {
+      "bids": "sub-11/nirs/sub-11_task-whitenoise_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "mat"
+      ],
+      "n_times_src": 4857,
+      "n_times_out": 4857,
+      "n_ch_src": 66,
+      "n_ch_out": 66,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.000000000000213,
+      "fs_out": 10.000000000000213,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 10,
+      "events_out": 10,
+      "ok": true,
+      "mne_ok": false,
+      "mne_error": "RuntimeError: read_raw_snirf can only handle processed data in the form of optical density or HbO/HbR, but got type fhbt",
+      "notes": [
+        "source/detector of each channel from the struct probe2d.probeSet grid (optode codes -1xxx = 8 sources, -2xxx = 7 detectors, numbered in code order; channel 1000+k between its two optodes)",
+        "NIRS-KIT-style MATLAB struct (v5); fs from variable T (sampling period)",
+        "probe wavelengths [695.0, 830.0] nm (hemoglobin-only source file) from source_file: Wave[nm]\t695\t830 (release: *_HB{A,M}_Probe1_{Oxy,Deoxy,Total}.csv and *_MES_Probe1.csv (UTF-16 Hitachi exports, \"Measure Information\" block))"
+      ],
+      "events_stats": {
+        "raw_rows": 10,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 10,
+      "events_tsv": 10,
+      "events_max_onset_s": 462.4,
+      "events_min_onset_s": 306.0,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 485.7,
+      "pos_dim": 0,
+      "n_channels": 66,
+      "types": {
+        "NIRSCWHBO": 22,
+        "NIRSCWHBR": 22,
+        "MISC": 22
+      }
+    },
+    {
+      "bids": "sub-12/nirs/sub-12_task-whitenoise_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "mat"
+      ],
+      "n_times_src": 4848,
+      "n_times_out": 4848,
+      "n_ch_src": 66,
+      "n_ch_out": 66,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.000000000000213,
+      "fs_out": 10.000000000000213,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 10,
+      "events_out": 10,
+      "ok": true,
+      "mne_ok": false,
+      "mne_error": "RuntimeError: read_raw_snirf can only handle processed data in the form of optical density or HbO/HbR, but got type fhbt",
+      "notes": [
+        "source/detector of each channel from the struct probe2d.probeSet grid (optode codes -1xxx = 8 sources, -2xxx = 7 detectors, numbered in code order; channel 1000+k between its two optodes)",
+        "NIRS-KIT-style MATLAB struct (v5); fs from variable T (sampling period)",
+        "probe wavelengths [695.0, 830.0] nm (hemoglobin-only source file) from source_file: Wave[nm]\t695\t830 (release: *_HB{A,M}_Probe1_{Oxy,Deoxy,Total}.csv and *_MES_Probe1.csv (UTF-16 Hitachi exports, \"Measure Information\" block))"
+      ],
+      "events_stats": {
+        "raw_rows": 10,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 10,
+      "events_tsv": 10,
+      "events_max_onset_s": 461.6,
+      "events_min_onset_s": 305.7,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 484.8,
+      "pos_dim": 0,
+      "n_channels": 66,
+      "types": {
+        "NIRSCWHBO": 22,
+        "NIRSCWHBR": 22,
+        "MISC": 22
+      }
+    },
+    {
+      "bids": "sub-13/nirs/sub-13_task-whitenoise_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "mat"
+      ],
+      "n_times_src": 4850,
+      "n_times_out": 4850,
+      "n_ch_src": 66,
+      "n_ch_out": 66,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.000000000000213,
+      "fs_out": 10.000000000000213,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 10,
+      "events_out": 10,
+      "ok": true,
+      "mne_ok": false,
+      "mne_error": "RuntimeError: read_raw_snirf can only handle processed data in the form of optical density or HbO/HbR, but got type fhbt",
+      "notes": [
+        "source/detector of each channel from the struct probe2d.probeSet grid (optode codes -1xxx = 8 sources, -2xxx = 7 detectors, numbered in code order; channel 1000+k between its two optodes)",
+        "NIRS-KIT-style MATLAB struct (v5); fs from variable T (sampling period)",
+        "probe wavelengths [695.0, 830.0] nm (hemoglobin-only source file) from source_file: Wave[nm]\t695\t830 (release: *_HB{A,M}_Probe1_{Oxy,Deoxy,Total}.csv and *_MES_Probe1.csv (UTF-16 Hitachi exports, \"Measure Information\" block))"
+      ],
+      "events_stats": {
+        "raw_rows": 10,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 10,
+      "events_tsv": 10,
+      "events_max_onset_s": 461.8,
+      "events_min_onset_s": 305.8,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 485.0,
+      "pos_dim": 0,
+      "n_channels": 66,
+      "types": {
+        "NIRSCWHBO": 22,
+        "NIRSCWHBR": 22,
+        "MISC": 22
+      }
+    },
+    {
+      "bids": "sub-15/nirs/sub-15_task-whitenoise_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "mat"
+      ],
+      "n_times_src": 4882,
+      "n_times_out": 4882,
+      "n_ch_src": 66,
+      "n_ch_out": 66,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.000000000000213,
+      "fs_out": 10.000000000000213,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 10,
+      "events_out": 10,
+      "ok": true,
+      "mne_ok": false,
+      "mne_error": "RuntimeError: read_raw_snirf can only handle processed data in the form of optical density or HbO/HbR, but got type fhbt",
+      "notes": [
+        "source/detector of each channel from the struct probe2d.probeSet grid (optode codes -1xxx = 8 sources, -2xxx = 7 detectors, numbered in code order; channel 1000+k between its two optodes)",
+        "NIRS-KIT-style MATLAB struct (v5); fs from variable T (sampling period)",
+        "probe wavelengths [695.0, 830.0] nm (hemoglobin-only source file) from source_file: Wave[nm]\t695\t830 (release: *_HB{A,M}_Probe1_{Oxy,Deoxy,Total}.csv and *_MES_Probe1.csv (UTF-16 Hitachi exports, \"Measure Information\" block))"
+      ],
+      "events_stats": {
+        "raw_rows": 10,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 10,
+      "events_tsv": 10,
+      "events_max_onset_s": 464.8,
+      "events_min_onset_s": 307.5,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 488.2,
+      "pos_dim": 0,
+      "n_channels": 66,
+      "types": {
+        "NIRSCWHBO": 22,
+        "NIRSCWHBR": 22,
+        "MISC": 22
+      }
+    },
+    {
+      "bids": "sub-16/nirs/sub-16_task-whitenoise_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "mat"
+      ],
+      "n_times_src": 4878,
+      "n_times_out": 4878,
+      "n_ch_src": 66,
+      "n_ch_out": 66,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.000000000000213,
+      "fs_out": 10.000000000000213,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 10,
+      "events_out": 10,
+      "ok": true,
+      "mne_ok": false,
+      "mne_error": "RuntimeError: read_raw_snirf can only handle processed data in the form of optical density or HbO/HbR, but got type fhbt",
+      "notes": [
+        "source/detector of each channel from the struct probe2d.probeSet grid (optode codes -1xxx = 8 sources, -2xxx = 7 detectors, numbered in code order; channel 1000+k between its two optodes)",
+        "NIRS-KIT-style MATLAB struct (v5); fs from variable T (sampling period)",
+        "probe wavelengths [695.0, 830.0] nm (hemoglobin-only source file) from source_file: Wave[nm]\t695\t830 (release: *_HB{A,M}_Probe1_{Oxy,Deoxy,Total}.csv and *_MES_Probe1.csv (UTF-16 Hitachi exports, \"Measure Information\" block))"
+      ],
+      "events_stats": {
+        "raw_rows": 10,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 10,
+      "events_tsv": 10,
+      "events_max_onset_s": 464.4,
+      "events_min_onset_s": 307.1,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 487.8,
+      "pos_dim": 0,
+      "n_channels": 66,
+      "types": {
+        "NIRSCWHBO": 22,
+        "NIRSCWHBR": 22,
+        "MISC": 22
+      }
+    },
+    {
+      "bids": "sub-17/nirs/sub-17_task-whitenoise_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "mat"
+      ],
+      "n_times_src": 3635,
+      "n_times_out": 3635,
+      "n_ch_src": 66,
+      "n_ch_out": 66,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.000000000000568,
+      "fs_out": 10.000000000000568,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 4,
+      "events_out": 4,
+      "ok": true,
+      "mne_ok": false,
+      "mne_error": "RuntimeError: read_raw_snirf can only handle processed data in the form of optical density or HbO/HbR, but got type fhbt",
+      "notes": [
+        "source/detector of each channel from the struct probe2d.probeSet grid (optode codes -1xxx = 8 sources, -2xxx = 7 detectors, numbered in code order; channel 1000+k between its two optodes)",
+        "NIRS-KIT-style MATLAB struct (v5); fs from variable T (sampling period)",
+        "probe wavelengths [695.0, 830.0] nm (hemoglobin-only source file) from source_file: Wave[nm]\t695\t830 (release: *_HB{A,M}_Probe1_{Oxy,Deoxy,Total}.csv and *_MES_Probe1.csv (UTF-16 Hitachi exports, \"Measure Information\" block))"
+      ],
+      "events_stats": {
+        "raw_rows": 4,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 4,
+      "events_tsv": 4,
+      "events_max_onset_s": 356.1,
+      "events_min_onset_s": 305.7,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 363.5,
+      "pos_dim": 0,
+      "n_channels": 66,
+      "types": {
+        "NIRSCWHBO": 22,
+        "NIRSCWHBR": 22,
+        "MISC": 22
+      }
+    },
+    {
+      "bids": "sub-17/nirs/sub-17_task-whitenoise_acq-TASK_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "mat"
+      ],
+      "n_times_src": 1807,
+      "n_times_out": 1807,
+      "n_ch_src": 66,
+      "n_ch_out": 66,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.000000000000213,
+      "fs_out": 10.000000000000213,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 10,
+      "events_out": 10,
+      "ok": true,
+      "mne_ok": false,
+      "mne_error": "RuntimeError: read_raw_snirf can only handle processed data in the form of optical density or HbO/HbR, but got type fhbt",
+      "notes": [
+        "source/detector of each channel from the struct probe2d.probeSet grid (optode codes -1xxx = 8 sources, -2xxx = 7 detectors, numbered in code order; channel 1000+k between its two optodes)",
+        "NIRS-KIT-style MATLAB struct (v5); fs from variable T (sampling period)",
+        "probe wavelengths [695.0, 830.0] nm (hemoglobin-only source file) from source_file: Wave[nm]\t695\t830 (release: *_HB{A,M}_Probe1_{Oxy,Deoxy,Total}.csv and *_MES_Probe1.csv (UTF-16 Hitachi exports, \"Measure Information\" block))"
+      ],
+      "events_stats": {
+        "raw_rows": 10,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 10,
+      "events_tsv": 10,
+      "events_max_onset_s": 164.8,
+      "events_min_onset_s": 8.8,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 180.7,
+      "pos_dim": 0,
+      "n_channels": 66,
+      "types": {
+        "NIRSCWHBO": 22,
+        "NIRSCWHBR": 22,
+        "MISC": 22
+      }
+    },
+    {
+      "bids": "sub-18/nirs/sub-18_task-whitenoise_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "mat"
+      ],
+      "n_times_src": 4784,
+      "n_times_out": 4784,
+      "n_ch_src": 66,
+      "n_ch_out": 66,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.000000000000213,
+      "fs_out": 10.000000000000213,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 10,
+      "events_out": 10,
+      "ok": true,
+      "mne_ok": false,
+      "mne_error": "RuntimeError: read_raw_snirf can only handle processed data in the form of optical density or HbO/HbR, but got type fhbt",
+      "notes": [
+        "source/detector of each channel from the struct probe2d.probeSet grid (optode codes -1xxx = 8 sources, -2xxx = 7 detectors, numbered in code order; channel 1000+k between its two optodes)",
+        "NIRS-KIT-style MATLAB struct (v5); fs from variable T (sampling period)",
+        "probe wavelengths [695.0, 830.0] nm (hemoglobin-only source file) from source_file: Wave[nm]\t695\t830 (release: *_HB{A,M}_Probe1_{Oxy,Deoxy,Total}.csv and *_MES_Probe1.csv (UTF-16 Hitachi exports, \"Measure Information\" block))"
+      ],
+      "events_stats": {
+        "raw_rows": 10,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 10,
+      "events_tsv": 10,
+      "events_max_onset_s": 461.7,
+      "events_min_onset_s": 305.8,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 478.4,
+      "pos_dim": 0,
+      "n_channels": 66,
+      "types": {
+        "NIRSCWHBO": 22,
+        "NIRSCWHBR": 22,
+        "MISC": 22
+      }
+    },
+    {
+      "bids": "sub-22/nirs/sub-22_task-whitenoise_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "mat"
+      ],
+      "n_times_src": 4860,
+      "n_times_out": 4860,
+      "n_ch_src": 66,
+      "n_ch_out": 66,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.000000000000213,
+      "fs_out": 10.000000000000213,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 10,
+      "events_out": 10,
+      "ok": true,
+      "mne_ok": false,
+      "mne_error": "RuntimeError: read_raw_snirf can only handle processed data in the form of optical density or HbO/HbR, but got type fhbt",
+      "notes": [
+        "source/detector of each channel from the struct probe2d.probeSet grid (optode codes -1xxx = 8 sources, -2xxx = 7 detectors, numbered in code order; channel 1000+k between its two optodes)",
+        "NIRS-KIT-style MATLAB struct (v5); fs from variable T (sampling period)",
+        "probe wavelengths [695.0, 830.0] nm (hemoglobin-only source file) from source_file: Wave[nm]\t695\t830 (release: *_HB{A,M}_Probe1_{Oxy,Deoxy,Total}.csv and *_MES_Probe1.csv (UTF-16 Hitachi exports, \"Measure Information\" block))"
+      ],
+      "events_stats": {
+        "raw_rows": 10,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 10,
+      "events_tsv": 10,
+      "events_max_onset_s": 462.7,
+      "events_min_onset_s": 305.8,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 486.0,
+      "pos_dim": 0,
+      "n_channels": 66,
+      "types": {
+        "NIRSCWHBO": 22,
+        "NIRSCWHBR": 22,
+        "MISC": 22
+      }
+    },
+    {
+      "bids": "sub-23/nirs/sub-23_task-whitenoise_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "mat"
+      ],
+      "n_times_src": 4850,
+      "n_times_out": 4850,
+      "n_ch_src": 66,
+      "n_ch_out": 66,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.000000000000213,
+      "fs_out": 10.000000000000213,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 10,
+      "events_out": 10,
+      "ok": true,
+      "mne_ok": false,
+      "mne_error": "RuntimeError: read_raw_snirf can only handle processed data in the form of optical density or HbO/HbR, but got type fhbt",
+      "notes": [
+        "source/detector of each channel from the struct probe2d.probeSet grid (optode codes -1xxx = 8 sources, -2xxx = 7 detectors, numbered in code order; channel 1000+k between its two optodes)",
+        "NIRS-KIT-style MATLAB struct (v5); fs from variable T (sampling period)",
+        "probe wavelengths [695.0, 830.0] nm (hemoglobin-only source file) from source_file: Wave[nm]\t695\t830 (release: *_HB{A,M}_Probe1_{Oxy,Deoxy,Total}.csv and *_MES_Probe1.csv (UTF-16 Hitachi exports, \"Measure Information\" block))"
+      ],
+      "events_stats": {
+        "raw_rows": 10,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 10,
+      "events_tsv": 10,
+      "events_max_onset_s": 461.7,
+      "events_min_onset_s": 305.8,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 485.0,
+      "pos_dim": 0,
+      "n_channels": 66,
+      "types": {
+        "NIRSCWHBO": 22,
+        "NIRSCWHBR": 22,
+        "MISC": 22
+      }
+    },
+    {
+      "bids": "sub-24/nirs/sub-24_task-whitenoise_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "mat"
+      ],
+      "n_times_src": 4879,
+      "n_times_out": 4879,
+      "n_ch_src": 66,
+      "n_ch_out": 66,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.000000000000213,
+      "fs_out": 10.000000000000213,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 10,
+      "events_out": 10,
+      "ok": true,
+      "mne_ok": false,
+      "mne_error": "RuntimeError: read_raw_snirf can only handle processed data in the form of optical density or HbO/HbR, but got type fhbt",
+      "notes": [
+        "source/detector of each channel from the struct probe2d.probeSet grid (optode codes -1xxx = 8 sources, -2xxx = 7 detectors, numbered in code order; channel 1000+k between its two optodes)",
+        "NIRS-KIT-style MATLAB struct (v5); fs from variable T (sampling period)",
+        "probe wavelengths [695.0, 830.0] nm (hemoglobin-only source file) from source_file: Wave[nm]\t695\t830 (release: *_HB{A,M}_Probe1_{Oxy,Deoxy,Total}.csv and *_MES_Probe1.csv (UTF-16 Hitachi exports, \"Measure Information\" block))"
+      ],
+      "events_stats": {
+        "raw_rows": 10,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 10,
+      "events_tsv": 10,
+      "events_max_onset_s": 464.6,
+      "events_min_onset_s": 307.1,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 487.9,
+      "pos_dim": 0,
+      "n_channels": 66,
+      "types": {
+        "NIRSCWHBO": 22,
+        "NIRSCWHBR": 22,
+        "MISC": 22
+      }
+    },
+    {
+      "bids": "sub-25/nirs/sub-25_task-whitenoise_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "mat"
+      ],
+      "n_times_src": 4850,
+      "n_times_out": 4850,
+      "n_ch_src": 66,
+      "n_ch_out": 66,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.000000000000213,
+      "fs_out": 10.000000000000213,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 10,
+      "events_out": 10,
+      "ok": true,
+      "mne_ok": false,
+      "mne_error": "RuntimeError: read_raw_snirf can only handle processed data in the form of optical density or HbO/HbR, but got type fhbt",
+      "notes": [
+        "source/detector of each channel from the struct probe2d.probeSet grid (optode codes -1xxx = 8 sources, -2xxx = 7 detectors, numbered in code order; channel 1000+k between its two optodes)",
+        "NIRS-KIT-style MATLAB struct (v5); fs from variable T (sampling period)",
+        "probe wavelengths [695.0, 830.0] nm (hemoglobin-only source file) from source_file: Wave[nm]\t695\t830 (release: *_HB{A,M}_Probe1_{Oxy,Deoxy,Total}.csv and *_MES_Probe1.csv (UTF-16 Hitachi exports, \"Measure Information\" block))"
+      ],
+      "events_stats": {
+        "raw_rows": 10,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 10,
+      "events_tsv": 10,
+      "events_max_onset_s": 461.8,
+      "events_min_onset_s": 305.8,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 485.0,
+      "pos_dim": 0,
+      "n_channels": 66,
+      "types": {
+        "NIRSCWHBO": 22,
+        "NIRSCWHBR": 22,
+        "MISC": 22
+      }
+    },
+    {
+      "bids": "sub-28/nirs/sub-28_task-whitenoise_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "mat"
+      ],
+      "n_times_src": 4551,
+      "n_times_out": 4551,
+      "n_ch_src": 66,
+      "n_ch_out": 66,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.000000000000213,
+      "fs_out": 10.000000000000213,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 9,
+      "events_out": 9,
+      "ok": true,
+      "mne_ok": false,
+      "mne_error": "RuntimeError: read_raw_snirf can only handle processed data in the form of optical density or HbO/HbR, but got type fhbt",
+      "notes": [
+        "source/detector of each channel from the struct probe2d.probeSet grid (optode codes -1xxx = 8 sources, -2xxx = 7 detectors, numbered in code order; channel 1000+k between its two optodes)",
+        "NIRS-KIT-style MATLAB struct (v5); fs from variable T (sampling period)",
+        "probe wavelengths [695.0, 830.0] nm (hemoglobin-only source file) from source_file: Wave[nm]\t695\t830 (release: *_HB{A,M}_Probe1_{Oxy,Deoxy,Total}.csv and *_MES_Probe1.csv (UTF-16 Hitachi exports, \"Measure Information\" block))"
+      ],
+      "events_stats": {
+        "raw_rows": 9,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 9,
+      "events_tsv": 9,
+      "events_max_onset_s": 446.5,
+      "events_min_onset_s": 305.7,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 455.1,
+      "pos_dim": 0,
+      "n_channels": 66,
+      "types": {
+        "NIRSCWHBO": 22,
+        "NIRSCWHBR": 22,
+        "MISC": 22
+      }
+    },
+    {
+      "bids": "sub-29/nirs/sub-29_task-whitenoise_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "mat"
+      ],
+      "n_times_src": 4849,
+      "n_times_out": 4849,
+      "n_ch_src": 66,
+      "n_ch_out": 66,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.000000000000213,
+      "fs_out": 10.000000000000213,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 10,
+      "events_out": 10,
+      "ok": true,
+      "mne_ok": false,
+      "mne_error": "RuntimeError: read_raw_snirf can only handle processed data in the form of optical density or HbO/HbR, but got type fhbt",
+      "notes": [
+        "source/detector of each channel from the struct probe2d.probeSet grid (optode codes -1xxx = 8 sources, -2xxx = 7 detectors, numbered in code order; channel 1000+k between its two optodes)",
+        "NIRS-KIT-style MATLAB struct (v5); fs from variable T (sampling period)",
+        "probe wavelengths [695.0, 830.0] nm (hemoglobin-only source file) from source_file: Wave[nm]\t695\t830 (release: *_HB{A,M}_Probe1_{Oxy,Deoxy,Total}.csv and *_MES_Probe1.csv (UTF-16 Hitachi exports, \"Measure Information\" block))"
+      ],
+      "events_stats": {
+        "raw_rows": 10,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 10,
+      "events_tsv": 10,
+      "events_max_onset_s": 461.6,
+      "events_min_onset_s": 305.7,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 484.9,
+      "pos_dim": 0,
+      "n_channels": 66,
+      "types": {
+        "NIRSCWHBO": 22,
+        "NIRSCWHBR": 22,
+        "MISC": 22
+      }
+    },
+    {
+      "bids": "sub-30/nirs/sub-30_task-whitenoise_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "mat"
+      ],
+      "n_times_src": 3003,
+      "n_times_out": 3003,
+      "n_ch_src": 66,
+      "n_ch_out": 66,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.000000000000568,
+      "fs_out": 10.000000000000568,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 0,
+      "events_out": 0,
+      "ok": true,
+      "mne_ok": false,
+      "mne_error": "RuntimeError: read_raw_snirf can only handle processed data in the form of optical density or HbO/HbR, but got type fhbt",
+      "notes": [
+        "source/detector of each channel from the struct probe2d.probeSet grid (optode codes -1xxx = 8 sources, -2xxx = 7 detectors, numbered in code order; channel 1000+k between its two optodes)",
+        "NIRS-KIT-style MATLAB struct (v5); fs from variable T (sampling period)",
+        "probe wavelengths [695.0, 830.0] nm (hemoglobin-only source file) from source_file: Wave[nm]\t695\t830 (release: *_HB{A,M}_Probe1_{Oxy,Deoxy,Total}.csv and *_MES_Probe1.csv (UTF-16 Hitachi exports, \"Measure Information\" block))"
+      ],
+      "events_stats": {
+        "raw_rows": 0,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 0,
+      "events_tsv": 0,
+      "events_max_onset_s": null,
+      "events_min_onset_s": null,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 300.3,
+      "pos_dim": 0,
+      "n_channels": 66,
+      "types": {
+        "NIRSCWHBO": 22,
+        "NIRSCWHBR": 22,
+        "MISC": 22
+      }
+    },
+    {
+      "bids": "sub-30/nirs/sub-30_task-whitenoise_acq-STIM_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "mat"
+      ],
+      "n_times_src": 2149,
+      "n_times_out": 2149,
+      "n_ch_src": 66,
+      "n_ch_out": 66,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.000000000000568,
+      "fs_out": 10.000000000000568,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 10,
+      "events_out": 10,
+      "ok": true,
+      "mne_ok": false,
+      "mne_error": "RuntimeError: read_raw_snirf can only handle processed data in the form of optical density or HbO/HbR, but got type fhbt",
+      "notes": [
+        "source/detector of each channel from the struct probe2d.probeSet grid (optode codes -1xxx = 8 sources, -2xxx = 7 detectors, numbered in code order; channel 1000+k between its two optodes)",
+        "NIRS-KIT-style MATLAB struct (v5); fs from variable T (sampling period)",
+        "probe wavelengths [695.0, 830.0] nm (hemoglobin-only source file) from source_file: Wave[nm]\t695\t830 (release: *_HB{A,M}_Probe1_{Oxy,Deoxy,Total}.csv and *_MES_Probe1.csv (UTF-16 Hitachi exports, \"Measure Information\" block))"
+      ],
+      "events_stats": {
+        "raw_rows": 10,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 10,
+      "events_tsv": 10,
+      "events_max_onset_s": 191.7,
+      "events_min_onset_s": 35.8,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 214.9,
+      "pos_dim": 0,
+      "n_channels": 66,
+      "types": {
+        "NIRSCWHBO": 22,
+        "NIRSCWHBR": 22,
+        "MISC": 22
+      }
+    },
+    {
+      "bids": "sub-35/nirs/sub-35_task-whitenoise_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "mat"
+      ],
+      "n_times_src": 4851,
+      "n_times_out": 4851,
+      "n_ch_src": 66,
+      "n_ch_out": 66,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.000000000000213,
+      "fs_out": 10.000000000000213,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 10,
+      "events_out": 10,
+      "ok": true,
+      "mne_ok": false,
+      "mne_error": "RuntimeError: read_raw_snirf can only handle processed data in the form of optical density or HbO/HbR, but got type fhbt",
+      "notes": [
+        "source/detector of each channel from the struct probe2d.probeSet grid (optode codes -1xxx = 8 sources, -2xxx = 7 detectors, numbered in code order; channel 1000+k between its two optodes)",
+        "NIRS-KIT-style MATLAB struct (v5); fs from variable T (sampling period)",
+        "probe wavelengths [695.0, 830.0] nm (hemoglobin-only source file) from source_file: Wave[nm]\t695\t830 (release: *_HB{A,M}_Probe1_{Oxy,Deoxy,Total}.csv and *_MES_Probe1.csv (UTF-16 Hitachi exports, \"Measure Information\" block))"
+      ],
+      "events_stats": {
+        "raw_rows": 10,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 10,
+      "events_tsv": 10,
+      "events_max_onset_s": 461.8,
+      "events_min_onset_s": 305.8,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 485.1,
+      "pos_dim": 0,
+      "n_channels": 66,
+      "types": {
+        "NIRSCWHBO": 22,
+        "NIRSCWHBR": 22,
+        "MISC": 22
+      }
+    },
+    {
+      "bids": "sub-39/nirs/sub-39_task-whitenoise_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "mat"
+      ],
+      "n_times_src": 4855,
+      "n_times_out": 4855,
+      "n_ch_src": 66,
+      "n_ch_out": 66,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.000000000000213,
+      "fs_out": 10.000000000000213,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 10,
+      "events_out": 10,
+      "ok": true,
+      "mne_ok": false,
+      "mne_error": "RuntimeError: read_raw_snirf can only handle processed data in the form of optical density or HbO/HbR, but got type fhbt",
+      "notes": [
+        "source/detector of each channel from the struct probe2d.probeSet grid (optode codes -1xxx = 8 sources, -2xxx = 7 detectors, numbered in code order; channel 1000+k between its two optodes)",
+        "NIRS-KIT-style MATLAB struct (v5); fs from variable T (sampling period)",
+        "probe wavelengths [695.0, 830.0] nm (hemoglobin-only source file) from source_file: Wave[nm]\t695\t830 (release: *_HB{A,M}_Probe1_{Oxy,Deoxy,Total}.csv and *_MES_Probe1.csv (UTF-16 Hitachi exports, \"Measure Information\" block))"
+      ],
+      "events_stats": {
+        "raw_rows": 10,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 10,
+      "events_tsv": 10,
+      "events_max_onset_s": 462.3,
+      "events_min_onset_s": 305.8,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 485.5,
+      "pos_dim": 0,
+      "n_channels": 66,
+      "types": {
+        "NIRSCWHBO": 22,
+        "NIRSCWHBR": 22,
+        "MISC": 22
+      }
+    },
+    {
+      "bids": "sub-06/nirs/sub-06_task-whitenoise_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "mat"
+      ],
+      "n_times_src": 4851,
+      "n_times_out": 4851,
+      "n_ch_src": 66,
+      "n_ch_out": 66,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.000000000000213,
+      "fs_out": 10.000000000000213,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 10,
+      "events_out": 10,
+      "ok": true,
+      "mne_ok": false,
+      "mne_error": "RuntimeError: read_raw_snirf can only handle processed data in the form of optical density or HbO/HbR, but got type fhbt",
+      "notes": [
+        "source/detector of each channel from the struct probe2d.probeSet grid (optode codes -1xxx = 8 sources, -2xxx = 7 detectors, numbered in code order; channel 1000+k between its two optodes)",
+        "NIRS-KIT-style MATLAB struct (v5); fs from variable T (sampling period)",
+        "probe wavelengths [695.0, 830.0] nm (hemoglobin-only source file) from source_file: Wave[nm]\t695\t830 (release: *_HB{A,M}_Probe1_{Oxy,Deoxy,Total}.csv and *_MES_Probe1.csv (UTF-16 Hitachi exports, \"Measure Information\" block))"
+      ],
+      "events_stats": {
+        "raw_rows": 10,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 10,
+      "events_tsv": 10,
+      "events_max_onset_s": 461.8,
+      "events_min_onset_s": 305.8,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 485.1,
+      "pos_dim": 0,
+      "n_channels": 66,
+      "types": {
+        "NIRSCWHBO": 22,
+        "NIRSCWHBR": 22,
+        "MISC": 22
+      }
+    },
+    {
+      "bids": "sub-07/nirs/sub-07_task-whitenoise_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "mat"
+      ],
+      "n_times_src": 4782,
+      "n_times_out": 4782,
+      "n_ch_src": 66,
+      "n_ch_out": 66,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.000000000000213,
+      "fs_out": 10.000000000000213,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 10,
+      "events_out": 10,
+      "ok": true,
+      "mne_ok": false,
+      "mne_error": "RuntimeError: read_raw_snirf can only handle processed data in the form of optical density or HbO/HbR, but got type fhbt",
+      "notes": [
+        "source/detector of each channel from the struct probe2d.probeSet grid (optode codes -1xxx = 8 sources, -2xxx = 7 detectors, numbered in code order; channel 1000+k between its two optodes)",
+        "NIRS-KIT-style MATLAB struct (v5); fs from variable T (sampling period)",
+        "probe wavelengths [695.0, 830.0] nm (hemoglobin-only source file) from source_file: Wave[nm]\t695\t830 (release: *_HB{A,M}_Probe1_{Oxy,Deoxy,Total}.csv and *_MES_Probe1.csv (UTF-16 Hitachi exports, \"Measure Information\" block))"
+      ],
+      "events_stats": {
+        "raw_rows": 10,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 10,
+      "events_tsv": 10,
+      "events_max_onset_s": 462.0,
+      "events_min_onset_s": 305.8,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 478.2,
+      "pos_dim": 0,
+      "n_channels": 66,
+      "types": {
+        "NIRSCWHBO": 22,
+        "NIRSCWHBR": 22,
+        "MISC": 22
+      }
+    },
+    {
+      "bids": "sub-08/nirs/sub-08_task-whitenoise_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "mat"
+      ],
+      "n_times_src": 4856,
+      "n_times_out": 4856,
+      "n_ch_src": 66,
+      "n_ch_out": 66,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.000000000000213,
+      "fs_out": 10.000000000000213,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 10,
+      "events_out": 10,
+      "ok": true,
+      "mne_ok": false,
+      "mne_error": "RuntimeError: read_raw_snirf can only handle processed data in the form of optical density or HbO/HbR, but got type fhbt",
+      "notes": [
+        "source/detector of each channel from the struct probe2d.probeSet grid (optode codes -1xxx = 8 sources, -2xxx = 7 detectors, numbered in code order; channel 1000+k between its two optodes)",
+        "NIRS-KIT-style MATLAB struct (v5); fs from variable T (sampling period)",
+        "probe wavelengths [695.0, 830.0] nm (hemoglobin-only source file) from source_file: Wave[nm]\t695\t830 (release: *_HB{A,M}_Probe1_{Oxy,Deoxy,Total}.csv and *_MES_Probe1.csv (UTF-16 Hitachi exports, \"Measure Information\" block))"
+      ],
+      "events_stats": {
+        "raw_rows": 10,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 10,
+      "events_tsv": 10,
+      "events_max_onset_s": 462.4,
+      "events_min_onset_s": 305.8,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 485.6,
+      "pos_dim": 0,
+      "n_channels": 66,
+      "types": {
+        "NIRSCWHBO": 22,
+        "NIRSCWHBR": 22,
+        "MISC": 22
+      }
+    },
+    {
+      "bids": "sub-A3/nirs/sub-A3_task-whitenoise_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "mat"
+      ],
+      "n_times_src": 4888,
+      "n_times_out": 4888,
+      "n_ch_src": 66,
+      "n_ch_out": 66,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.000000000000213,
+      "fs_out": 10.000000000000213,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 10,
+      "events_out": 10,
+      "ok": true,
+      "mne_ok": false,
+      "mne_error": "RuntimeError: read_raw_snirf can only handle processed data in the form of optical density or HbO/HbR, but got type fhbt",
+      "notes": [
+        "source/detector of each channel from the struct probe2d.probeSet grid (optode codes -1xxx = 8 sources, -2xxx = 7 detectors, numbered in code order; channel 1000+k between its two optodes)",
+        "NIRS-KIT-style MATLAB struct (v5); fs from variable T (sampling period)",
+        "probe wavelengths [695.0, 830.0] nm (hemoglobin-only source file) from source_file: Wave[nm]\t695\t830 (release: *_HB{A,M}_Probe1_{Oxy,Deoxy,Total}.csv and *_MES_Probe1.csv (UTF-16 Hitachi exports, \"Measure Information\" block))"
+      ],
+      "events_stats": {
+        "raw_rows": 10,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 10,
+      "events_tsv": 10,
+      "events_max_onset_s": 465.4,
+      "events_min_onset_s": 307.9,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 488.8,
+      "pos_dim": 0,
+      "n_channels": 66,
+      "types": {
+        "NIRSCWHBO": 22,
+        "NIRSCWHBR": 22,
+        "MISC": 22
+      }
+    },
+    {
+      "bids": "sub-A4/nirs/sub-A4_task-whitenoise_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "mat"
+      ],
+      "n_times_src": 4875,
+      "n_times_out": 4875,
+      "n_ch_src": 66,
+      "n_ch_out": 66,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.000000000000213,
+      "fs_out": 10.000000000000213,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 10,
+      "events_out": 10,
+      "ok": true,
+      "mne_ok": false,
+      "mne_error": "RuntimeError: read_raw_snirf can only handle processed data in the form of optical density or HbO/HbR, but got type fhbt",
+      "notes": [
+        "source/detector of each channel from the struct probe2d.probeSet grid (optode codes -1xxx = 8 sources, -2xxx = 7 detectors, numbered in code order; channel 1000+k between its two optodes)",
+        "NIRS-KIT-style MATLAB struct (v5); fs from variable T (sampling period)",
+        "probe wavelengths [695.0, 830.0] nm (hemoglobin-only source file) from source_file: Wave[nm]\t695\t830 (release: *_HB{A,M}_Probe1_{Oxy,Deoxy,Total}.csv and *_MES_Probe1.csv (UTF-16 Hitachi exports, \"Measure Information\" block))"
+      ],
+      "events_stats": {
+        "raw_rows": 10,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 10,
+      "events_tsv": 10,
+      "events_max_onset_s": 464.2,
+      "events_min_onset_s": 307.1,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 487.5,
+      "pos_dim": 0,
+      "n_channels": 66,
+      "types": {
+        "NIRSCWHBO": 22,
+        "NIRSCWHBR": 22,
+        "MISC": 22
+      }
+    }
+  ],
+  "errors": [],
+  "subject_rules": {
+    "regex": 23
+  },
+  "subjects": 21,
+  "subjects_census": "unknown",
+  "subjects_expected": 21,
+  "hours": 2.847,
+  "n_ok": 23,
+  "n_fail": 0,
+  "n_source_unusable": 0,
+  "allow_failures": false,
+  "rt_all": true,
+  "seconds": 8.6
+}

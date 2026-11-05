@@ -1,0 +1,23 @@
+# sourcedata of this private NEMAR copy
+
+## mendeley_c3sdcp2m5b/: the original release, exactly as downloaded
+
+- Source: mendeley mendeley:c3sdcp2m5b, DOI https://doi.org/10.17632/c3sdcp2m5b, URL https://data.mendeley.com/datasets/c3sdcp2m5b
+- Title (repository metadata): Task-based dynamic functional connectivity in infants after exposure to regular white noise during natural sleep: An fNIRS study
+- Retrieved: 2026-11-04T01:41:11Z by the fNIRS census downloader (files fetched from the repository API; the repository checksum of each file was checked at download where the repository publishes one).
+- Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode); see LICENCE-source.txt.
+- Files: 489 of 535 original files (487,079,650 of 516,404,287 bytes), same relative paths as released. Archives are kept as released (not unpacked).
+- Checksums: mendeley_c3sdcp2m5b/MANIFEST.tsv lists path, bytes, sha256 and md5 of every included file and the repository checksum (match / n/a when the repository publishes none). Repository checksum checks: {"repo_checksum_sha256_match": 535}.
+- Download receipts of our downloader (DONE, receipt.json, *.verified checksum files: 537 files) are not part of the release and are not included.
+
+## Privacy screen of the original files
+
+Every original file was screened (archives and office files member by member, HDF5/SNIRF and MAT strings, EDF headers, text). A file is left out when it holds a direct identifier: an e-mail address outside documentation files, a phone number, an identifier label (medical-record number, birth-date or patient-name labels), a filled person-name header field, a participant code that the BIDS conversion replaced by a pseudonym, an EDF patient field with a name or birth date, a camera photograph, or audio/video. Matched text is never recorded.
+- Left out: 46 files (29,324,637 bytes); reasons (files): {"forbidden_token": 46}. List: mendeley_c3sdcp2m5b/EXCLUDED.tsv.
+- Dates and times: 0 included files contain date strings (acquisition dates/times as released by the authors). They are kept unchanged in sourcedata; the BIDS files of this copy carry no recording dates.
+- The BIDS validator does not read sourcedata/.
+
+## Paper
+
+- Not included as PDF (licence_not_allowed: the open-access licence does not allow redistribution (CC BY-NC-ND, cc by-nc-nd, cc-by-nc-nd)). Citation: Task-based functional connectivity in infants after exposure to regular white noise during natural sleep measured by fNIRS, Scientific Reports 2025, https://doi.org/10.1038/s41598-025-14774-7.
+

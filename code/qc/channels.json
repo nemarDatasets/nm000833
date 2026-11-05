@@ -1,0 +1,64 @@
+{
+ "id": "mendeley_c3sdcp2m5b",
+ "qc_version": "qc-1",
+ "n_recordings": 23,
+ "n_read": 23,
+ "channels_per_recording": {
+  "66": 23
+ },
+ "n_subjects": 21,
+ "recordings_per_subject": {
+  "1": 19,
+  "2": 2
+ },
+ "channels_per_subject_max": {
+  "66": 21
+ },
+ "sources_used": {
+  "8": 23
+ },
+ "detectors_used": {
+  "7": 23
+ },
+ "sd_pairs": {
+  "22": 23
+ },
+ "wavelengths": {
+  "695,830": 23
+ },
+ "channel_types_total": {
+  "hbo": 506,
+  "hbr": 506,
+  "hbt": 506
+ },
+ "channel_type_sets": {
+  "hbo:22,hbr:22,hbt:22": 23
+ },
+ "short_pairs": {
+  "0": 23
+ },
+ "short_how": {
+  "3D distance < 15 mm": 23
+ },
+ "layout_signatures": 1,
+ "layout_main_share": 1.0,
+ "outlier_recordings": [],
+ "n_outlier_recordings": 0,
+ "outlier_subjects": [],
+ "channel_stats_overall": {
+  "n_channels_total": 1518,
+  "pct_channels_flat_gt50": 0.0,
+  "pct_channels_nan_gt50": 0.0,
+  "pct_channels_saturated_gt5": 1.12,
+  "sci_median_of_recordings": null,
+  "cardiac_frac_median_of_recordings": 6.39014e-05,
+  "note": "cardiac_frac = Welch power 0.8-1.8 Hz / power 0.01-min(fs/2,5) Hz per channel (None when fs <= 3.6 Hz); SCI = correlation of the two wavelengths band-passed 0.7-1.5 Hz per source-detector pair (raw/OD only)."
+ },
+ "layout_flags": [],
+ "layout_verdict": "CONSISTENT",
+ "plots": [
+  "channels_distribution.png",
+  "channels_quality.png",
+  "channels_sd_heatmap.png"
+ ]
+}

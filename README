@@ -60,3 +60,9 @@ Task-based dynamic functional connectivity in infants after exposure to regular 
 - the raw Hitachi MES intensity exports are not in this copy (their headers carry personal identifiers; conversion needs a dedicated reader).
 - 14 recordings of this release also appear, as their 0.01-0.08 Hz band-pass version, in Mendeley dataset ts9bgxht4z by the same depositor.
 
+## Source data, code and quality checks (version 1.0.1)
+
+- sourcedata/mendeley_c3sdcp2m5b/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
+- code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
+- code/qc/: unit check NOT_STATED (hbo: unit as released, not stated (magnitudes suggest uM); hbr: unit as released, not stated (magnitudes suggest uM); hbt: unit as released, not stated (magnitudes suggest uM)); channel layout CONSISTENT, 0 outlier recordings.
+- Paper (not included as PDF: licence/availability): https://doi.org/10.1038/s41598-025-14774-7
