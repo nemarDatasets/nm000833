@@ -1,4 +1,4 @@
-# Task-based dynamic functional connectivity in infants after exposure to regular white noise during natural sleep: An fNIRS study
+# fNIRS functional connectivity in infants after white-noise exposure during sleep (Li et al. 2025)
 
 Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
 
@@ -74,9 +74,10 @@ Acquisition facts that the recording files do not state, with where each value c
 - the raw Hitachi MES intensity exports are not in this copy (their headers carry personal identifiers; conversion needs a dedicated reader).
 - 14 recordings of this release also appear, as their 0.01-0.08 Hz band-pass version, in Mendeley dataset ts9bgxht4z by the same depositor.
 
-## Source data, code and quality checks (version 1.0.1)
+## Source data, code and quality checks (version 1.0.3)
 
 - sourcedata/mendeley_c3sdcp2m5b/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
 - code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
-- code/qc/: unit check NOT_STATED (hbo: unit as released, not stated (magnitudes suggest uM); hbr: unit as released, not stated (magnitudes suggest uM); hbt: unit as released, not stated (magnitudes suggest uM)); channel layout CONSISTENT, 0 outlier recordings.
+- code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
+- code/qc/: unit check FLAG (hbo: declared unit implies median SD 325 uM (outside 0.005-50.0 uM); magnitudes fit uM (scaling factor ~1e+3); declared unit implies median SD 3.34e+03 uM (outside 0.005-50.0 uM); magnitudes fit uM (scaling factor ~1e+3); hbr: declared unit implies median SD 236 uM (outside 0.005-50.0 uM); magnitude); channel layout CONSISTENT, 0 outlier recordings.
 - Paper (not included as PDF: licence/availability): https://doi.org/10.1038/s41598-025-14774-7

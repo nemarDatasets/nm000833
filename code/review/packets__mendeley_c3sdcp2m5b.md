@@ -2,8 +2,8 @@
 
 - cid: mendeley:c3sdcp2m5b | family: table | census format: generic:mat | device: unknown | licence: CC-BY-4.0 | census hours unknown | census participants unknown
 - BIDS tree: /voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/work/mendeley_c3sdcp2m5b/bids
-- converter snapshot: /voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/code/c23d9f42a1/scripts/fnirs_bids (commit c23d9f42a1)
-- dataset config: /voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/code/c23d9f42a1/scripts/fnirs_bids/configs/mendeley_c3sdcp2m5b.json
+- converter snapshot: /voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/code/ca02b73ce3/scripts/fnirs_bids (commit ca02b73ce3)
+- dataset config: /voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/code/ca02b73ce3/scripts/fnirs_bids/configs/mendeley_c3sdcp2m5b.json
 
 ## Gate report
 ```json
@@ -36,7 +36,9 @@
   "src_stim_rows": 213,
   "duplicate_rows": 0,
   "placeholder_rows": 0,
-  "from_source_events_tsv": 0
+  "from_source_events_tsv": 0,
+  "onsets_beyond_recording": 0,
+  "onset_unparsable": 0
  },
  "warnings": [],
  "privacy": {
@@ -46,7 +48,7 @@
   "tokens_checked": 2
  },
  "files": 139,
- "bytes": 59876963,
+ "bytes": 59877913,
  "subjects": 21,
  "hours": 2.847,
  "verdict": "GATE_OK",
@@ -65,6 +67,10 @@
 - aggregates over recordings: {'data_exact': 23, 'time_equal': 23, 'mne_ok': 0, 'optodes_differ_from_first_run': 0, 'pos_dim_0': 23, 'events_from_reader_stim': 23}
 
 ## Tree (top level + first subject; tree total 139 files)
+- .bidsignore
+- .git
+- .gitignore
+- .nemar
 - README
 - code
 - dataset_description.json
@@ -86,10 +92,6 @@
 - sub-25
 - sub-28
 - sub-29
-- sub-30
-- sub-35
-- sub-39
-- sub-A3
 
 ## dataset_description.json
 ```
@@ -109,7 +111,7 @@
   "GeneratedBy": [
     {
       "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
-      "Version": "c23d9f42a1",
+      "Version": "ca02b73ce3",
       "CodeURL": "https://github.com/bruAristimunha/ieeg-discovery-agent/tree/fnirs-bids/scripts/fnirs_bids",
       "Description": "Conversion of the public release to BIDS-NIRS for a private NEMAR copy"
     }
@@ -183,7 +185,7 @@ Task-based dynamic functional connectivity in infants after exposure to regular 
 
 - Recordings converted: 23 of 23 selected (table files in the release); subjects: 21; total duration: 2.847 h.
 - fNIRS recording files found by the census, by format: {'table': 23}. Only the table files were converted.
-- Other files in the release, not converted (file type: count, from the census inventory): {'mat': 228, 'csv': 92, 'xlsx': 1}. They stay available from the source repository.
+- Other files in the release, not converted (file type: count, from the census inventory): {'mat': 205, 'csv': 92, 'xlsx': 1}. They stay available from the source repository.
 - Not converted: 205 band-pass-filtered copies of the recordings (<code> a-b.mat = 0.0a-0.0b Hz, cropped, NIRS-KIT preprocessed), 214 .txt 22x22 connectivity matrices, and the Hitachi ETG-4000 csv exports (23 *_MES_Probe1.csv raw 695/830 nm data and 69 *_HBA/HBM_Probe1_{Oxy,Deoxy,Total}.csv Hb exports), whose headers carry personal identifiers.
 - Tasks (BIDS task labels): whitenoise.
 - Signal type (census): Hb concentration (table names/headers).
@@ -202,6 +204,12 @@ Task-based dynamic functional connectivity in infants after exposure to regular 
 - 0 of 23 converted files open with mne.io.read_raw_snirf (MNE-Python).
 - Original files are not included under sourcedata/ in this copy (they keep acquisition dates and source folder names that this copy removes); they remain available from the source repository.
 - Notes from the readers: NIRS-KIT-style MATLAB struct (v5); fs from variable T (sampling period); probe wavelengths [695.0, 830.0] nm (hemoglobin-only source file) from source_file: Wave[nm]	695	830 (release: *_HB{A,M}_Probe1_{Oxy,Deoxy,Total}.csv and *_MES_Probe1.csv (UTF-16 Hitachi exports, "Measure Information" block)); source/detector of each channel from the struct probe2d.probeSet grid (optode codes -1xxx = 8 sources, -2xxx = 7 detectors, numbered in code order; channel 1000+k between its two optodes).
+
+## Known issues
+
+- 23 of 23 converted files do not open with mne.io.read_raw_snirf (MNE-Python): HbT (or another processed type) is in the main SNIRF data block and mne.io.read_raw_snirf reads only optical density or HbO/HbR there (the BIDS validator accepts them).
+- The release does not state the unit of the HbO/HbR/HbT values: channels.tsv gives units n/a and the values are stored as released (their magnitudes alone do not identify the unit).
+- 14 recordings of this copy (sub-A3, sub-07, sub-08, sub-11, sub-12, sub-13, sub-16, sub-17 acq-TASK, sub-18, sub-25, sub-28, sub-29, sub-30 acq-STIM, sub-39) also appear, as their 0.01-0.08 Hz band-pass version, in Mendeley dataset ts9bgxht4z (source id mendeley_ts9bgxht4z, same depositor, converted as a separate copy; there labelled sub-03, sub-07, sub-08, sub-11, sub-12, sub-13, sub-16, sub-17, sub-18, sub-25, sub-28, sub-29, sub-30, sub-39). Do not pool the two copies as different infants.
 
 ## Optode positions
 

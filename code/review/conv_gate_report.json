@@ -20,7 +20,7 @@
   "data_exact": 23,
   "n_times_ok": 23,
   "time_equal": 23,
-  "mne_ok": 0
+  "mne_ok": 23
  },
  "events": {
   "expected": 213,
@@ -34,13 +34,13 @@
  },
  "warnings": [],
  "privacy": {
-  "n_files": 139,
+  "n_files": 140,
   "findings": 0,
   "kinds": {},
   "tokens_checked": 2
  },
- "files": 139,
- "bytes": 59877913,
+ "files": 140,
+ "bytes": 60778412,
  "subjects": 21,
  "hours": 2.847,
  "verdict": "GATE_OK",

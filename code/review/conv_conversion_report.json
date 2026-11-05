@@ -31,12 +31,15 @@
       "events_src": 10,
       "events_out": 10,
       "ok": true,
-      "mne_ok": false,
-      "mne_error": "RuntimeError: read_raw_snirf can only handle processed data in the form of optical density or HbO/HbR, but got type fhbt",
+      "mne_ok": true,
+      "mne_n_times": 4857,
+      "mne_n_ch": 44,
       "notes": [
         "source/detector of each channel from the struct probe2d.probeSet grid (optode codes -1xxx = 8 sources, -2xxx = 7 detectors, numbered in code order; channel 1000+k between its two optodes)",
         "NIRS-KIT-style MATLAB struct (v5); fs from variable T (sampling period)",
-        "probe wavelengths [695.0, 830.0] nm (hemoglobin-only source file) from source_file: Wave[nm]\t695\t830 (release: *_HB{A,M}_Probe1_{Oxy,Deoxy,Total}.csv and *_MES_Probe1.csv (UTF-16 Hitachi exports, \"Measure Information\" block))"
+        "HbT channels are stored in a second SNIRF data block (/nirs/data2, same time vector); /nirs/data1 holds the other channels, because mne.io.read_raw_snirf reads only data1 and refuses HbT (dataset config hbt_separate_block: MNE read_raw_snirf reads data1 only and refuses HbT (fhbt); HbT kept losslessly in /nirs/data2)",
+        "hemoglobin values are in mM.mm (concentration x path length) as released (from the documented export convention of the software, not the dataset (https://github.com/hkwgc/open-potato (commit 06f4c58b9df9b30f58093c920136c62c880b572d) op/viewer/plot_view1.m:37; op/BlockFilter/FilterDef_MotionCheck.m:6 ; Sut)); SNIRF dataUnit left out because SNIRF/MNE have no such unit; channels.tsv units states it",
+        "probe wavelengths [695.0, 830.0] nm (hemoglobin-only source file) from stated by the data release (/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103/data/mendeley/c3sdcp2m5b/11_HBM_Probe1_Oxy.csv header (UTF-16, tab))"
       ],
       "events_stats": {
         "raw_rows": 10,
@@ -82,12 +85,15 @@
       "events_src": 10,
       "events_out": 10,
       "ok": true,
-      "mne_ok": false,
-      "mne_error": "RuntimeError: read_raw_snirf can only handle processed data in the form of optical density or HbO/HbR, but got type fhbt",
+      "mne_ok": true,
+      "mne_n_times": 4848,
+      "mne_n_ch": 44,
       "notes": [
         "source/detector of each channel from the struct probe2d.probeSet grid (optode codes -1xxx = 8 sources, -2xxx = 7 detectors, numbered in code order; channel 1000+k between its two optodes)",
         "NIRS-KIT-style MATLAB struct (v5); fs from variable T (sampling period)",
-        "probe wavelengths [695.0, 830.0] nm (hemoglobin-only source file) from source_file: Wave[nm]\t695\t830 (release: *_HB{A,M}_Probe1_{Oxy,Deoxy,Total}.csv and *_MES_Probe1.csv (UTF-16 Hitachi exports, \"Measure Information\" block))"
+        "HbT channels are stored in a second SNIRF data block (/nirs/data2, same time vector); /nirs/data1 holds the other channels, because mne.io.read_raw_snirf reads only data1 and refuses HbT (dataset config hbt_separate_block: MNE read_raw_snirf reads data1 only and refuses HbT (fhbt); HbT kept losslessly in /nirs/data2)",
+        "hemoglobin values are in mM.mm (concentration x path length) as released (from the documented export convention of the software, not the dataset (https://github.com/hkwgc/open-potato (commit 06f4c58b9df9b30f58093c920136c62c880b572d) op/viewer/plot_view1.m:37; op/BlockFilter/FilterDef_MotionCheck.m:6 ; Sut)); SNIRF dataUnit left out because SNIRF/MNE have no such unit; channels.tsv units states it",
+        "probe wavelengths [695.0, 830.0] nm (hemoglobin-only source file) from stated by the data release (/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103/data/mendeley/c3sdcp2m5b/11_HBM_Probe1_Oxy.csv header (UTF-16, tab))"
       ],
       "events_stats": {
         "raw_rows": 10,
@@ -133,12 +139,15 @@
       "events_src": 10,
       "events_out": 10,
       "ok": true,
-      "mne_ok": false,
-      "mne_error": "RuntimeError: read_raw_snirf can only handle processed data in the form of optical density or HbO/HbR, but got type fhbt",
+      "mne_ok": true,
+      "mne_n_times": 4850,
+      "mne_n_ch": 44,
       "notes": [
         "source/detector of each channel from the struct probe2d.probeSet grid (optode codes -1xxx = 8 sources, -2xxx = 7 detectors, numbered in code order; channel 1000+k between its two optodes)",
         "NIRS-KIT-style MATLAB struct (v5); fs from variable T (sampling period)",
-        "probe wavelengths [695.0, 830.0] nm (hemoglobin-only source file) from source_file: Wave[nm]\t695\t830 (release: *_HB{A,M}_Probe1_{Oxy,Deoxy,Total}.csv and *_MES_Probe1.csv (UTF-16 Hitachi exports, \"Measure Information\" block))"
+        "HbT channels are stored in a second SNIRF data block (/nirs/data2, same time vector); /nirs/data1 holds the other channels, because mne.io.read_raw_snirf reads only data1 and refuses HbT (dataset config hbt_separate_block: MNE read_raw_snirf reads data1 only and refuses HbT (fhbt); HbT kept losslessly in /nirs/data2)",
+        "hemoglobin values are in mM.mm (concentration x path length) as released (from the documented export convention of the software, not the dataset (https://github.com/hkwgc/open-potato (commit 06f4c58b9df9b30f58093c920136c62c880b572d) op/viewer/plot_view1.m:37; op/BlockFilter/FilterDef_MotionCheck.m:6 ; Sut)); SNIRF dataUnit left out because SNIRF/MNE have no such unit; channels.tsv units states it",
+        "probe wavelengths [695.0, 830.0] nm (hemoglobin-only source file) from stated by the data release (/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103/data/mendeley/c3sdcp2m5b/11_HBM_Probe1_Oxy.csv header (UTF-16, tab))"
       ],
       "events_stats": {
         "raw_rows": 10,
@@ -184,12 +193,15 @@
       "events_src": 10,
       "events_out": 10,
       "ok": true,
-      "mne_ok": false,
-      "mne_error": "RuntimeError: read_raw_snirf can only handle processed data in the form of optical density or HbO/HbR, but got type fhbt",
+      "mne_ok": true,
+      "mne_n_times": 4882,
+      "mne_n_ch": 44,
       "notes": [
         "source/detector of each channel from the struct probe2d.probeSet grid (optode codes -1xxx = 8 sources, -2xxx = 7 detectors, numbered in code order; channel 1000+k between its two optodes)",
         "NIRS-KIT-style MATLAB struct (v5); fs from variable T (sampling period)",
-        "probe wavelengths [695.0, 830.0] nm (hemoglobin-only source file) from source_file: Wave[nm]\t695\t830 (release: *_HB{A,M}_Probe1_{Oxy,Deoxy,Total}.csv and *_MES_Probe1.csv (UTF-16 Hitachi exports, \"Measure Information\" block))"
+        "HbT channels are stored in a second SNIRF data block (/nirs/data2, same time vector); /nirs/data1 holds the other channels, because mne.io.read_raw_snirf reads only data1 and refuses HbT (dataset config hbt_separate_block: MNE read_raw_snirf reads data1 only and refuses HbT (fhbt); HbT kept losslessly in /nirs/data2)",
+        "hemoglobin values are in mM.mm (concentration x path length) as released (from the documented export convention of the software, not the dataset (https://github.com/hkwgc/open-potato (commit 06f4c58b9df9b30f58093c920136c62c880b572d) op/viewer/plot_view1.m:37; op/BlockFilter/FilterDef_MotionCheck.m:6 ; Sut)); SNIRF dataUnit left out because SNIRF/MNE have no such unit; channels.tsv units states it",
+        "probe wavelengths [695.0, 830.0] nm (hemoglobin-only source file) from stated by the data release (/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103/data/mendeley/c3sdcp2m5b/11_HBM_Probe1_Oxy.csv header (UTF-16, tab))"
       ],
       "events_stats": {
         "raw_rows": 10,
@@ -235,12 +247,15 @@
       "events_src": 10,
       "events_out": 10,
       "ok": true,
-      "mne_ok": false,
-      "mne_error": "RuntimeError: read_raw_snirf can only handle processed data in the form of optical density or HbO/HbR, but got type fhbt",
+      "mne_ok": true,
+      "mne_n_times": 4878,
+      "mne_n_ch": 44,
       "notes": [
         "source/detector of each channel from the struct probe2d.probeSet grid (optode codes -1xxx = 8 sources, -2xxx = 7 detectors, numbered in code order; channel 1000+k between its two optodes)",
         "NIRS-KIT-style MATLAB struct (v5); fs from variable T (sampling period)",
-        "probe wavelengths [695.0, 830.0] nm (hemoglobin-only source file) from source_file: Wave[nm]\t695\t830 (release: *_HB{A,M}_Probe1_{Oxy,Deoxy,Total}.csv and *_MES_Probe1.csv (UTF-16 Hitachi exports, \"Measure Information\" block))"
+        "HbT channels are stored in a second SNIRF data block (/nirs/data2, same time vector); /nirs/data1 holds the other channels, because mne.io.read_raw_snirf reads only data1 and refuses HbT (dataset config hbt_separate_block: MNE read_raw_snirf reads data1 only and refuses HbT (fhbt); HbT kept losslessly in /nirs/data2)",
+        "hemoglobin values are in mM.mm (concentration x path length) as released (from the documented export convention of the software, not the dataset (https://github.com/hkwgc/open-potato (commit 06f4c58b9df9b30f58093c920136c62c880b572d) op/viewer/plot_view1.m:37; op/BlockFilter/FilterDef_MotionCheck.m:6 ; Sut)); SNIRF dataUnit left out because SNIRF/MNE have no such unit; channels.tsv units states it",
+        "probe wavelengths [695.0, 830.0] nm (hemoglobin-only source file) from stated by the data release (/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103/data/mendeley/c3sdcp2m5b/11_HBM_Probe1_Oxy.csv header (UTF-16, tab))"
       ],
       "events_stats": {
         "raw_rows": 10,
@@ -286,12 +301,15 @@
       "events_src": 4,
       "events_out": 4,
       "ok": true,
-      "mne_ok": false,
-      "mne_error": "RuntimeError: read_raw_snirf can only handle processed data in the form of optical density or HbO/HbR, but got type fhbt",
+      "mne_ok": true,
+      "mne_n_times": 3635,
+      "mne_n_ch": 44,
       "notes": [
         "source/detector of each channel from the struct probe2d.probeSet grid (optode codes -1xxx = 8 sources, -2xxx = 7 detectors, numbered in code order; channel 1000+k between its two optodes)",
         "NIRS-KIT-style MATLAB struct (v5); fs from variable T (sampling period)",
-        "probe wavelengths [695.0, 830.0] nm (hemoglobin-only source file) from source_file: Wave[nm]\t695\t830 (release: *_HB{A,M}_Probe1_{Oxy,Deoxy,Total}.csv and *_MES_Probe1.csv (UTF-16 Hitachi exports, \"Measure Information\" block))"
+        "HbT channels are stored in a second SNIRF data block (/nirs/data2, same time vector); /nirs/data1 holds the other channels, because mne.io.read_raw_snirf reads only data1 and refuses HbT (dataset config hbt_separate_block: MNE read_raw_snirf reads data1 only and refuses HbT (fhbt); HbT kept losslessly in /nirs/data2)",
+        "hemoglobin values are in mM.mm (concentration x path length) as released (from the documented export convention of the software, not the dataset (https://github.com/hkwgc/open-potato (commit 06f4c58b9df9b30f58093c920136c62c880b572d) op/viewer/plot_view1.m:37; op/BlockFilter/FilterDef_MotionCheck.m:6 ; Sut)); SNIRF dataUnit left out because SNIRF/MNE have no such unit; channels.tsv units states it",
+        "probe wavelengths [695.0, 830.0] nm (hemoglobin-only source file) from stated by the data release (/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103/data/mendeley/c3sdcp2m5b/11_HBM_Probe1_Oxy.csv header (UTF-16, tab))"
       ],
       "events_stats": {
         "raw_rows": 4,
@@ -337,12 +355,15 @@
       "events_src": 10,
       "events_out": 10,
       "ok": true,
-      "mne_ok": false,
-      "mne_error": "RuntimeError: read_raw_snirf can only handle processed data in the form of optical density or HbO/HbR, but got type fhbt",
+      "mne_ok": true,
+      "mne_n_times": 1807,
+      "mne_n_ch": 44,
       "notes": [
         "source/detector of each channel from the struct probe2d.probeSet grid (optode codes -1xxx = 8 sources, -2xxx = 7 detectors, numbered in code order; channel 1000+k between its two optodes)",
         "NIRS-KIT-style MATLAB struct (v5); fs from variable T (sampling period)",
-        "probe wavelengths [695.0, 830.0] nm (hemoglobin-only source file) from source_file: Wave[nm]\t695\t830 (release: *_HB{A,M}_Probe1_{Oxy,Deoxy,Total}.csv and *_MES_Probe1.csv (UTF-16 Hitachi exports, \"Measure Information\" block))"
+        "HbT channels are stored in a second SNIRF data block (/nirs/data2, same time vector); /nirs/data1 holds the other channels, because mne.io.read_raw_snirf reads only data1 and refuses HbT (dataset config hbt_separate_block: MNE read_raw_snirf reads data1 only and refuses HbT (fhbt); HbT kept losslessly in /nirs/data2)",
+        "hemoglobin values are in mM.mm (concentration x path length) as released (from the documented export convention of the software, not the dataset (https://github.com/hkwgc/open-potato (commit 06f4c58b9df9b30f58093c920136c62c880b572d) op/viewer/plot_view1.m:37; op/BlockFilter/FilterDef_MotionCheck.m:6 ; Sut)); SNIRF dataUnit left out because SNIRF/MNE have no such unit; channels.tsv units states it",
+        "probe wavelengths [695.0, 830.0] nm (hemoglobin-only source file) from stated by the data release (/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103/data/mendeley/c3sdcp2m5b/11_HBM_Probe1_Oxy.csv header (UTF-16, tab))"
       ],
       "events_stats": {
         "raw_rows": 10,
@@ -388,12 +409,15 @@
       "events_src": 10,
       "events_out": 10,
       "ok": true,
-      "mne_ok": false,
-      "mne_error": "RuntimeError: read_raw_snirf can only handle processed data in the form of optical density or HbO/HbR, but got type fhbt",
+      "mne_ok": true,
+      "mne_n_times": 4784,
+      "mne_n_ch": 44,
       "notes": [
         "source/detector of each channel from the struct probe2d.probeSet grid (optode codes -1xxx = 8 sources, -2xxx = 7 detectors, numbered in code order; channel 1000+k between its two optodes)",
         "NIRS-KIT-style MATLAB struct (v5); fs from variable T (sampling period)",
-        "probe wavelengths [695.0, 830.0] nm (hemoglobin-only source file) from source_file: Wave[nm]\t695\t830 (release: *_HB{A,M}_Probe1_{Oxy,Deoxy,Total}.csv and *_MES_Probe1.csv (UTF-16 Hitachi exports, \"Measure Information\" block))"
+        "HbT channels are stored in a second SNIRF data block (/nirs/data2, same time vector); /nirs/data1 holds the other channels, because mne.io.read_raw_snirf reads only data1 and refuses HbT (dataset config hbt_separate_block: MNE read_raw_snirf reads data1 only and refuses HbT (fhbt); HbT kept losslessly in /nirs/data2)",
+        "hemoglobin values are in mM.mm (concentration x path length) as released (from the documented export convention of the software, not the dataset (https://github.com/hkwgc/open-potato (commit 06f4c58b9df9b30f58093c920136c62c880b572d) op/viewer/plot_view1.m:37; op/BlockFilter/FilterDef_MotionCheck.m:6 ; Sut)); SNIRF dataUnit left out because SNIRF/MNE have no such unit; channels.tsv units states it",
+        "probe wavelengths [695.0, 830.0] nm (hemoglobin-only source file) from stated by the data release (/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103/data/mendeley/c3sdcp2m5b/11_HBM_Probe1_Oxy.csv header (UTF-16, tab))"
       ],
       "events_stats": {
         "raw_rows": 10,
@@ -439,12 +463,15 @@
       "events_src": 10,
       "events_out": 10,
       "ok": true,
-      "mne_ok": false,
-      "mne_error": "RuntimeError: read_raw_snirf can only handle processed data in the form of optical density or HbO/HbR, but got type fhbt",
+      "mne_ok": true,
+      "mne_n_times": 4860,
+      "mne_n_ch": 44,
       "notes": [
         "source/detector of each channel from the struct probe2d.probeSet grid (optode codes -1xxx = 8 sources, -2xxx = 7 detectors, numbered in code order; channel 1000+k between its two optodes)",
         "NIRS-KIT-style MATLAB struct (v5); fs from variable T (sampling period)",
-        "probe wavelengths [695.0, 830.0] nm (hemoglobin-only source file) from source_file: Wave[nm]\t695\t830 (release: *_HB{A,M}_Probe1_{Oxy,Deoxy,Total}.csv and *_MES_Probe1.csv (UTF-16 Hitachi exports, \"Measure Information\" block))"
+        "HbT channels are stored in a second SNIRF data block (/nirs/data2, same time vector); /nirs/data1 holds the other channels, because mne.io.read_raw_snirf reads only data1 and refuses HbT (dataset config hbt_separate_block: MNE read_raw_snirf reads data1 only and refuses HbT (fhbt); HbT kept losslessly in /nirs/data2)",
+        "hemoglobin values are in mM.mm (concentration x path length) as released (from the documented export convention of the software, not the dataset (https://github.com/hkwgc/open-potato (commit 06f4c58b9df9b30f58093c920136c62c880b572d) op/viewer/plot_view1.m:37; op/BlockFilter/FilterDef_MotionCheck.m:6 ; Sut)); SNIRF dataUnit left out because SNIRF/MNE have no such unit; channels.tsv units states it",
+        "probe wavelengths [695.0, 830.0] nm (hemoglobin-only source file) from stated by the data release (/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103/data/mendeley/c3sdcp2m5b/11_HBM_Probe1_Oxy.csv header (UTF-16, tab))"
       ],
       "events_stats": {
         "raw_rows": 10,
@@ -490,12 +517,15 @@
       "events_src": 10,
       "events_out": 10,
       "ok": true,
-      "mne_ok": false,
-      "mne_error": "RuntimeError: read_raw_snirf can only handle processed data in the form of optical density or HbO/HbR, but got type fhbt",
+      "mne_ok": true,
+      "mne_n_times": 4850,
+      "mne_n_ch": 44,
       "notes": [
         "source/detector of each channel from the struct probe2d.probeSet grid (optode codes -1xxx = 8 sources, -2xxx = 7 detectors, numbered in code order; channel 1000+k between its two optodes)",
         "NIRS-KIT-style MATLAB struct (v5); fs from variable T (sampling period)",
-        "probe wavelengths [695.0, 830.0] nm (hemoglobin-only source file) from source_file: Wave[nm]\t695\t830 (release: *_HB{A,M}_Probe1_{Oxy,Deoxy,Total}.csv and *_MES_Probe1.csv (UTF-16 Hitachi exports, \"Measure Information\" block))"
+        "HbT channels are stored in a second SNIRF data block (/nirs/data2, same time vector); /nirs/data1 holds the other channels, because mne.io.read_raw_snirf reads only data1 and refuses HbT (dataset config hbt_separate_block: MNE read_raw_snirf reads data1 only and refuses HbT (fhbt); HbT kept losslessly in /nirs/data2)",
+        "hemoglobin values are in mM.mm (concentration x path length) as released (from the documented export convention of the software, not the dataset (https://github.com/hkwgc/open-potato (commit 06f4c58b9df9b30f58093c920136c62c880b572d) op/viewer/plot_view1.m:37; op/BlockFilter/FilterDef_MotionCheck.m:6 ; Sut)); SNIRF dataUnit left out because SNIRF/MNE have no such unit; channels.tsv units states it",
+        "probe wavelengths [695.0, 830.0] nm (hemoglobin-only source file) from stated by the data release (/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103/data/mendeley/c3sdcp2m5b/11_HBM_Probe1_Oxy.csv header (UTF-16, tab))"
       ],
       "events_stats": {
         "raw_rows": 10,
@@ -541,12 +571,15 @@
       "events_src": 10,
       "events_out": 10,
       "ok": true,
-      "mne_ok": false,
-      "mne_error": "RuntimeError: read_raw_snirf can only handle processed data in the form of optical density or HbO/HbR, but got type fhbt",
+      "mne_ok": true,
+      "mne_n_times": 4879,
+      "mne_n_ch": 44,
       "notes": [
         "source/detector of each channel from the struct probe2d.probeSet grid (optode codes -1xxx = 8 sources, -2xxx = 7 detectors, numbered in code order; channel 1000+k between its two optodes)",
         "NIRS-KIT-style MATLAB struct (v5); fs from variable T (sampling period)",
-        "probe wavelengths [695.0, 830.0] nm (hemoglobin-only source file) from source_file: Wave[nm]\t695\t830 (release: *_HB{A,M}_Probe1_{Oxy,Deoxy,Total}.csv and *_MES_Probe1.csv (UTF-16 Hitachi exports, \"Measure Information\" block))"
+        "HbT channels are stored in a second SNIRF data block (/nirs/data2, same time vector); /nirs/data1 holds the other channels, because mne.io.read_raw_snirf reads only data1 and refuses HbT (dataset config hbt_separate_block: MNE read_raw_snirf reads data1 only and refuses HbT (fhbt); HbT kept losslessly in /nirs/data2)",
+        "hemoglobin values are in mM.mm (concentration x path length) as released (from the documented export convention of the software, not the dataset (https://github.com/hkwgc/open-potato (commit 06f4c58b9df9b30f58093c920136c62c880b572d) op/viewer/plot_view1.m:37; op/BlockFilter/FilterDef_MotionCheck.m:6 ; Sut)); SNIRF dataUnit left out because SNIRF/MNE have no such unit; channels.tsv units states it",
+        "probe wavelengths [695.0, 830.0] nm (hemoglobin-only source file) from stated by the data release (/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103/data/mendeley/c3sdcp2m5b/11_HBM_Probe1_Oxy.csv header (UTF-16, tab))"
       ],
       "events_stats": {
         "raw_rows": 10,
@@ -592,12 +625,15 @@
       "events_src": 10,
       "events_out": 10,
       "ok": true,
-      "mne_ok": false,
-      "mne_error": "RuntimeError: read_raw_snirf can only handle processed data in the form of optical density or HbO/HbR, but got type fhbt",
+      "mne_ok": true,
+      "mne_n_times": 4850,
+      "mne_n_ch": 44,
       "notes": [
         "source/detector of each channel from the struct probe2d.probeSet grid (optode codes -1xxx = 8 sources, -2xxx = 7 detectors, numbered in code order; channel 1000+k between its two optodes)",
         "NIRS-KIT-style MATLAB struct (v5); fs from variable T (sampling period)",
-        "probe wavelengths [695.0, 830.0] nm (hemoglobin-only source file) from source_file: Wave[nm]\t695\t830 (release: *_HB{A,M}_Probe1_{Oxy,Deoxy,Total}.csv and *_MES_Probe1.csv (UTF-16 Hitachi exports, \"Measure Information\" block))"
+        "HbT channels are stored in a second SNIRF data block (/nirs/data2, same time vector); /nirs/data1 holds the other channels, because mne.io.read_raw_snirf reads only data1 and refuses HbT (dataset config hbt_separate_block: MNE read_raw_snirf reads data1 only and refuses HbT (fhbt); HbT kept losslessly in /nirs/data2)",
+        "hemoglobin values are in mM.mm (concentration x path length) as released (from the documented export convention of the software, not the dataset (https://github.com/hkwgc/open-potato (commit 06f4c58b9df9b30f58093c920136c62c880b572d) op/viewer/plot_view1.m:37; op/BlockFilter/FilterDef_MotionCheck.m:6 ; Sut)); SNIRF dataUnit left out because SNIRF/MNE have no such unit; channels.tsv units states it",
+        "probe wavelengths [695.0, 830.0] nm (hemoglobin-only source file) from stated by the data release (/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103/data/mendeley/c3sdcp2m5b/11_HBM_Probe1_Oxy.csv header (UTF-16, tab))"
       ],
       "events_stats": {
         "raw_rows": 10,
@@ -643,12 +679,15 @@
       "events_src": 9,
       "events_out": 9,
       "ok": true,
-      "mne_ok": false,
-      "mne_error": "RuntimeError: read_raw_snirf can only handle processed data in the form of optical density or HbO/HbR, but got type fhbt",
+      "mne_ok": true,
+      "mne_n_times": 4551,
+      "mne_n_ch": 44,
       "notes": [
         "source/detector of each channel from the struct probe2d.probeSet grid (optode codes -1xxx = 8 sources, -2xxx = 7 detectors, numbered in code order; channel 1000+k between its two optodes)",
         "NIRS-KIT-style MATLAB struct (v5); fs from variable T (sampling period)",
-        "probe wavelengths [695.0, 830.0] nm (hemoglobin-only source file) from source_file: Wave[nm]\t695\t830 (release: *_HB{A,M}_Probe1_{Oxy,Deoxy,Total}.csv and *_MES_Probe1.csv (UTF-16 Hitachi exports, \"Measure Information\" block))"
+        "HbT channels are stored in a second SNIRF data block (/nirs/data2, same time vector); /nirs/data1 holds the other channels, because mne.io.read_raw_snirf reads only data1 and refuses HbT (dataset config hbt_separate_block: MNE read_raw_snirf reads data1 only and refuses HbT (fhbt); HbT kept losslessly in /nirs/data2)",
+        "hemoglobin values are in mM.mm (concentration x path length) as released (from the documented export convention of the software, not the dataset (https://github.com/hkwgc/open-potato (commit 06f4c58b9df9b30f58093c920136c62c880b572d) op/viewer/plot_view1.m:37; op/BlockFilter/FilterDef_MotionCheck.m:6 ; Sut)); SNIRF dataUnit left out because SNIRF/MNE have no such unit; channels.tsv units states it",
+        "probe wavelengths [695.0, 830.0] nm (hemoglobin-only source file) from stated by the data release (/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103/data/mendeley/c3sdcp2m5b/11_HBM_Probe1_Oxy.csv header (UTF-16, tab))"
       ],
       "events_stats": {
         "raw_rows": 9,
@@ -694,12 +733,15 @@
       "events_src": 10,
       "events_out": 10,
       "ok": true,
-      "mne_ok": false,
-      "mne_error": "RuntimeError: read_raw_snirf can only handle processed data in the form of optical density or HbO/HbR, but got type fhbt",
+      "mne_ok": true,
+      "mne_n_times": 4849,
+      "mne_n_ch": 44,
       "notes": [
         "source/detector of each channel from the struct probe2d.probeSet grid (optode codes -1xxx = 8 sources, -2xxx = 7 detectors, numbered in code order; channel 1000+k between its two optodes)",
         "NIRS-KIT-style MATLAB struct (v5); fs from variable T (sampling period)",
-        "probe wavelengths [695.0, 830.0] nm (hemoglobin-only source file) from source_file: Wave[nm]\t695\t830 (release: *_HB{A,M}_Probe1_{Oxy,Deoxy,Total}.csv and *_MES_Probe1.csv (UTF-16 Hitachi exports, \"Measure Information\" block))"
+        "HbT channels are stored in a second SNIRF data block (/nirs/data2, same time vector); /nirs/data1 holds the other channels, because mne.io.read_raw_snirf reads only data1 and refuses HbT (dataset config hbt_separate_block: MNE read_raw_snirf reads data1 only and refuses HbT (fhbt); HbT kept losslessly in /nirs/data2)",
+        "hemoglobin values are in mM.mm (concentration x path length) as released (from the documented export convention of the software, not the dataset (https://github.com/hkwgc/open-potato (commit 06f4c58b9df9b30f58093c920136c62c880b572d) op/viewer/plot_view1.m:37; op/BlockFilter/FilterDef_MotionCheck.m:6 ; Sut)); SNIRF dataUnit left out because SNIRF/MNE have no such unit; channels.tsv units states it",
+        "probe wavelengths [695.0, 830.0] nm (hemoglobin-only source file) from stated by the data release (/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103/data/mendeley/c3sdcp2m5b/11_HBM_Probe1_Oxy.csv header (UTF-16, tab))"
       ],
       "events_stats": {
         "raw_rows": 10,
@@ -745,12 +787,15 @@
       "events_src": 0,
       "events_out": 0,
       "ok": true,
-      "mne_ok": false,
-      "mne_error": "RuntimeError: read_raw_snirf can only handle processed data in the form of optical density or HbO/HbR, but got type fhbt",
+      "mne_ok": true,
+      "mne_n_times": 3003,
+      "mne_n_ch": 44,
       "notes": [
         "source/detector of each channel from the struct probe2d.probeSet grid (optode codes -1xxx = 8 sources, -2xxx = 7 detectors, numbered in code order; channel 1000+k between its two optodes)",
         "NIRS-KIT-style MATLAB struct (v5); fs from variable T (sampling period)",
-        "probe wavelengths [695.0, 830.0] nm (hemoglobin-only source file) from source_file: Wave[nm]\t695\t830 (release: *_HB{A,M}_Probe1_{Oxy,Deoxy,Total}.csv and *_MES_Probe1.csv (UTF-16 Hitachi exports, \"Measure Information\" block))"
+        "HbT channels are stored in a second SNIRF data block (/nirs/data2, same time vector); /nirs/data1 holds the other channels, because mne.io.read_raw_snirf reads only data1 and refuses HbT (dataset config hbt_separate_block: MNE read_raw_snirf reads data1 only and refuses HbT (fhbt); HbT kept losslessly in /nirs/data2)",
+        "hemoglobin values are in mM.mm (concentration x path length) as released (from the documented export convention of the software, not the dataset (https://github.com/hkwgc/open-potato (commit 06f4c58b9df9b30f58093c920136c62c880b572d) op/viewer/plot_view1.m:37; op/BlockFilter/FilterDef_MotionCheck.m:6 ; Sut)); SNIRF dataUnit left out because SNIRF/MNE have no such unit; channels.tsv units states it",
+        "probe wavelengths [695.0, 830.0] nm (hemoglobin-only source file) from stated by the data release (/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103/data/mendeley/c3sdcp2m5b/11_HBM_Probe1_Oxy.csv header (UTF-16, tab))"
       ],
       "events_stats": {
         "raw_rows": 0,
@@ -796,12 +841,15 @@
       "events_src": 10,
       "events_out": 10,
       "ok": true,
-      "mne_ok": false,
-      "mne_error": "RuntimeError: read_raw_snirf can only handle processed data in the form of optical density or HbO/HbR, but got type fhbt",
+      "mne_ok": true,
+      "mne_n_times": 2149,
+      "mne_n_ch": 44,
       "notes": [
         "source/detector of each channel from the struct probe2d.probeSet grid (optode codes -1xxx = 8 sources, -2xxx = 7 detectors, numbered in code order; channel 1000+k between its two optodes)",
         "NIRS-KIT-style MATLAB struct (v5); fs from variable T (sampling period)",
-        "probe wavelengths [695.0, 830.0] nm (hemoglobin-only source file) from source_file: Wave[nm]\t695\t830 (release: *_HB{A,M}_Probe1_{Oxy,Deoxy,Total}.csv and *_MES_Probe1.csv (UTF-16 Hitachi exports, \"Measure Information\" block))"
+        "HbT channels are stored in a second SNIRF data block (/nirs/data2, same time vector); /nirs/data1 holds the other channels, because mne.io.read_raw_snirf reads only data1 and refuses HbT (dataset config hbt_separate_block: MNE read_raw_snirf reads data1 only and refuses HbT (fhbt); HbT kept losslessly in /nirs/data2)",
+        "hemoglobin values are in mM.mm (concentration x path length) as released (from the documented export convention of the software, not the dataset (https://github.com/hkwgc/open-potato (commit 06f4c58b9df9b30f58093c920136c62c880b572d) op/viewer/plot_view1.m:37; op/BlockFilter/FilterDef_MotionCheck.m:6 ; Sut)); SNIRF dataUnit left out because SNIRF/MNE have no such unit; channels.tsv units states it",
+        "probe wavelengths [695.0, 830.0] nm (hemoglobin-only source file) from stated by the data release (/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103/data/mendeley/c3sdcp2m5b/11_HBM_Probe1_Oxy.csv header (UTF-16, tab))"
       ],
       "events_stats": {
         "raw_rows": 10,
@@ -847,12 +895,15 @@
       "events_src": 10,
       "events_out": 10,
       "ok": true,
-      "mne_ok": false,
-      "mne_error": "RuntimeError: read_raw_snirf can only handle processed data in the form of optical density or HbO/HbR, but got type fhbt",
+      "mne_ok": true,
+      "mne_n_times": 4851,
+      "mne_n_ch": 44,
       "notes": [
         "source/detector of each channel from the struct probe2d.probeSet grid (optode codes -1xxx = 8 sources, -2xxx = 7 detectors, numbered in code order; channel 1000+k between its two optodes)",
         "NIRS-KIT-style MATLAB struct (v5); fs from variable T (sampling period)",
-        "probe wavelengths [695.0, 830.0] nm (hemoglobin-only source file) from source_file: Wave[nm]\t695\t830 (release: *_HB{A,M}_Probe1_{Oxy,Deoxy,Total}.csv and *_MES_Probe1.csv (UTF-16 Hitachi exports, \"Measure Information\" block))"
+        "HbT channels are stored in a second SNIRF data block (/nirs/data2, same time vector); /nirs/data1 holds the other channels, because mne.io.read_raw_snirf reads only data1 and refuses HbT (dataset config hbt_separate_block: MNE read_raw_snirf reads data1 only and refuses HbT (fhbt); HbT kept losslessly in /nirs/data2)",
+        "hemoglobin values are in mM.mm (concentration x path length) as released (from the documented export convention of the software, not the dataset (https://github.com/hkwgc/open-potato (commit 06f4c58b9df9b30f58093c920136c62c880b572d) op/viewer/plot_view1.m:37; op/BlockFilter/FilterDef_MotionCheck.m:6 ; Sut)); SNIRF dataUnit left out because SNIRF/MNE have no such unit; channels.tsv units states it",
+        "probe wavelengths [695.0, 830.0] nm (hemoglobin-only source file) from stated by the data release (/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103/data/mendeley/c3sdcp2m5b/11_HBM_Probe1_Oxy.csv header (UTF-16, tab))"
       ],
       "events_stats": {
         "raw_rows": 10,
@@ -898,12 +949,15 @@
       "events_src": 10,
       "events_out": 10,
       "ok": true,
-      "mne_ok": false,
-      "mne_error": "RuntimeError: read_raw_snirf can only handle processed data in the form of optical density or HbO/HbR, but got type fhbt",
+      "mne_ok": true,
+      "mne_n_times": 4855,
+      "mne_n_ch": 44,
       "notes": [
         "source/detector of each channel from the struct probe2d.probeSet grid (optode codes -1xxx = 8 sources, -2xxx = 7 detectors, numbered in code order; channel 1000+k between its two optodes)",
         "NIRS-KIT-style MATLAB struct (v5); fs from variable T (sampling period)",
-        "probe wavelengths [695.0, 830.0] nm (hemoglobin-only source file) from source_file: Wave[nm]\t695\t830 (release: *_HB{A,M}_Probe1_{Oxy,Deoxy,Total}.csv and *_MES_Probe1.csv (UTF-16 Hitachi exports, \"Measure Information\" block))"
+        "HbT channels are stored in a second SNIRF data block (/nirs/data2, same time vector); /nirs/data1 holds the other channels, because mne.io.read_raw_snirf reads only data1 and refuses HbT (dataset config hbt_separate_block: MNE read_raw_snirf reads data1 only and refuses HbT (fhbt); HbT kept losslessly in /nirs/data2)",
+        "hemoglobin values are in mM.mm (concentration x path length) as released (from the documented export convention of the software, not the dataset (https://github.com/hkwgc/open-potato (commit 06f4c58b9df9b30f58093c920136c62c880b572d) op/viewer/plot_view1.m:37; op/BlockFilter/FilterDef_MotionCheck.m:6 ; Sut)); SNIRF dataUnit left out because SNIRF/MNE have no such unit; channels.tsv units states it",
+        "probe wavelengths [695.0, 830.0] nm (hemoglobin-only source file) from stated by the data release (/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103/data/mendeley/c3sdcp2m5b/11_HBM_Probe1_Oxy.csv header (UTF-16, tab))"
       ],
       "events_stats": {
         "raw_rows": 10,
@@ -949,12 +1003,15 @@
       "events_src": 10,
       "events_out": 10,
       "ok": true,
-      "mne_ok": false,
-      "mne_error": "RuntimeError: read_raw_snirf can only handle processed data in the form of optical density or HbO/HbR, but got type fhbt",
+      "mne_ok": true,
+      "mne_n_times": 4851,
+      "mne_n_ch": 44,
       "notes": [
         "source/detector of each channel from the struct probe2d.probeSet grid (optode codes -1xxx = 8 sources, -2xxx = 7 detectors, numbered in code order; channel 1000+k between its two optodes)",
         "NIRS-KIT-style MATLAB struct (v5); fs from variable T (sampling period)",
-        "probe wavelengths [695.0, 830.0] nm (hemoglobin-only source file) from source_file: Wave[nm]\t695\t830 (release: *_HB{A,M}_Probe1_{Oxy,Deoxy,Total}.csv and *_MES_Probe1.csv (UTF-16 Hitachi exports, \"Measure Information\" block))"
+        "HbT channels are stored in a second SNIRF data block (/nirs/data2, same time vector); /nirs/data1 holds the other channels, because mne.io.read_raw_snirf reads only data1 and refuses HbT (dataset config hbt_separate_block: MNE read_raw_snirf reads data1 only and refuses HbT (fhbt); HbT kept losslessly in /nirs/data2)",
+        "hemoglobin values are in mM.mm (concentration x path length) as released (from the documented export convention of the software, not the dataset (https://github.com/hkwgc/open-potato (commit 06f4c58b9df9b30f58093c920136c62c880b572d) op/viewer/plot_view1.m:37; op/BlockFilter/FilterDef_MotionCheck.m:6 ; Sut)); SNIRF dataUnit left out because SNIRF/MNE have no such unit; channels.tsv units states it",
+        "probe wavelengths [695.0, 830.0] nm (hemoglobin-only source file) from stated by the data release (/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103/data/mendeley/c3sdcp2m5b/11_HBM_Probe1_Oxy.csv header (UTF-16, tab))"
       ],
       "events_stats": {
         "raw_rows": 10,
@@ -1000,12 +1057,15 @@
       "events_src": 10,
       "events_out": 10,
       "ok": true,
-      "mne_ok": false,
-      "mne_error": "RuntimeError: read_raw_snirf can only handle processed data in the form of optical density or HbO/HbR, but got type fhbt",
+      "mne_ok": true,
+      "mne_n_times": 4782,
+      "mne_n_ch": 44,
       "notes": [
         "source/detector of each channel from the struct probe2d.probeSet grid (optode codes -1xxx = 8 sources, -2xxx = 7 detectors, numbered in code order; channel 1000+k between its two optodes)",
         "NIRS-KIT-style MATLAB struct (v5); fs from variable T (sampling period)",
-        "probe wavelengths [695.0, 830.0] nm (hemoglobin-only source file) from source_file: Wave[nm]\t695\t830 (release: *_HB{A,M}_Probe1_{Oxy,Deoxy,Total}.csv and *_MES_Probe1.csv (UTF-16 Hitachi exports, \"Measure Information\" block))"
+        "HbT channels are stored in a second SNIRF data block (/nirs/data2, same time vector); /nirs/data1 holds the other channels, because mne.io.read_raw_snirf reads only data1 and refuses HbT (dataset config hbt_separate_block: MNE read_raw_snirf reads data1 only and refuses HbT (fhbt); HbT kept losslessly in /nirs/data2)",
+        "hemoglobin values are in mM.mm (concentration x path length) as released (from the documented export convention of the software, not the dataset (https://github.com/hkwgc/open-potato (commit 06f4c58b9df9b30f58093c920136c62c880b572d) op/viewer/plot_view1.m:37; op/BlockFilter/FilterDef_MotionCheck.m:6 ; Sut)); SNIRF dataUnit left out because SNIRF/MNE have no such unit; channels.tsv units states it",
+        "probe wavelengths [695.0, 830.0] nm (hemoglobin-only source file) from stated by the data release (/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103/data/mendeley/c3sdcp2m5b/11_HBM_Probe1_Oxy.csv header (UTF-16, tab))"
       ],
       "events_stats": {
         "raw_rows": 10,
@@ -1051,12 +1111,15 @@
       "events_src": 10,
       "events_out": 10,
       "ok": true,
-      "mne_ok": false,
-      "mne_error": "RuntimeError: read_raw_snirf can only handle processed data in the form of optical density or HbO/HbR, but got type fhbt",
+      "mne_ok": true,
+      "mne_n_times": 4856,
+      "mne_n_ch": 44,
       "notes": [
         "source/detector of each channel from the struct probe2d.probeSet grid (optode codes -1xxx = 8 sources, -2xxx = 7 detectors, numbered in code order; channel 1000+k between its two optodes)",
         "NIRS-KIT-style MATLAB struct (v5); fs from variable T (sampling period)",
-        "probe wavelengths [695.0, 830.0] nm (hemoglobin-only source file) from source_file: Wave[nm]\t695\t830 (release: *_HB{A,M}_Probe1_{Oxy,Deoxy,Total}.csv and *_MES_Probe1.csv (UTF-16 Hitachi exports, \"Measure Information\" block))"
+        "HbT channels are stored in a second SNIRF data block (/nirs/data2, same time vector); /nirs/data1 holds the other channels, because mne.io.read_raw_snirf reads only data1 and refuses HbT (dataset config hbt_separate_block: MNE read_raw_snirf reads data1 only and refuses HbT (fhbt); HbT kept losslessly in /nirs/data2)",
+        "hemoglobin values are in mM.mm (concentration x path length) as released (from the documented export convention of the software, not the dataset (https://github.com/hkwgc/open-potato (commit 06f4c58b9df9b30f58093c920136c62c880b572d) op/viewer/plot_view1.m:37; op/BlockFilter/FilterDef_MotionCheck.m:6 ; Sut)); SNIRF dataUnit left out because SNIRF/MNE have no such unit; channels.tsv units states it",
+        "probe wavelengths [695.0, 830.0] nm (hemoglobin-only source file) from stated by the data release (/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103/data/mendeley/c3sdcp2m5b/11_HBM_Probe1_Oxy.csv header (UTF-16, tab))"
       ],
       "events_stats": {
         "raw_rows": 10,
@@ -1102,12 +1165,15 @@
       "events_src": 10,
       "events_out": 10,
       "ok": true,
-      "mne_ok": false,
-      "mne_error": "RuntimeError: read_raw_snirf can only handle processed data in the form of optical density or HbO/HbR, but got type fhbt",
+      "mne_ok": true,
+      "mne_n_times": 4888,
+      "mne_n_ch": 44,
       "notes": [
         "source/detector of each channel from the struct probe2d.probeSet grid (optode codes -1xxx = 8 sources, -2xxx = 7 detectors, numbered in code order; channel 1000+k between its two optodes)",
         "NIRS-KIT-style MATLAB struct (v5); fs from variable T (sampling period)",
-        "probe wavelengths [695.0, 830.0] nm (hemoglobin-only source file) from source_file: Wave[nm]\t695\t830 (release: *_HB{A,M}_Probe1_{Oxy,Deoxy,Total}.csv and *_MES_Probe1.csv (UTF-16 Hitachi exports, \"Measure Information\" block))"
+        "HbT channels are stored in a second SNIRF data block (/nirs/data2, same time vector); /nirs/data1 holds the other channels, because mne.io.read_raw_snirf reads only data1 and refuses HbT (dataset config hbt_separate_block: MNE read_raw_snirf reads data1 only and refuses HbT (fhbt); HbT kept losslessly in /nirs/data2)",
+        "hemoglobin values are in mM.mm (concentration x path length) as released (from the documented export convention of the software, not the dataset (https://github.com/hkwgc/open-potato (commit 06f4c58b9df9b30f58093c920136c62c880b572d) op/viewer/plot_view1.m:37; op/BlockFilter/FilterDef_MotionCheck.m:6 ; Sut)); SNIRF dataUnit left out because SNIRF/MNE have no such unit; channels.tsv units states it",
+        "probe wavelengths [695.0, 830.0] nm (hemoglobin-only source file) from stated by the data release (/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103/data/mendeley/c3sdcp2m5b/11_HBM_Probe1_Oxy.csv header (UTF-16, tab))"
       ],
       "events_stats": {
         "raw_rows": 10,
@@ -1153,12 +1219,15 @@
       "events_src": 10,
       "events_out": 10,
       "ok": true,
-      "mne_ok": false,
-      "mne_error": "RuntimeError: read_raw_snirf can only handle processed data in the form of optical density or HbO/HbR, but got type fhbt",
+      "mne_ok": true,
+      "mne_n_times": 4875,
+      "mne_n_ch": 44,
       "notes": [
         "source/detector of each channel from the struct probe2d.probeSet grid (optode codes -1xxx = 8 sources, -2xxx = 7 detectors, numbered in code order; channel 1000+k between its two optodes)",
         "NIRS-KIT-style MATLAB struct (v5); fs from variable T (sampling period)",
-        "probe wavelengths [695.0, 830.0] nm (hemoglobin-only source file) from source_file: Wave[nm]\t695\t830 (release: *_HB{A,M}_Probe1_{Oxy,Deoxy,Total}.csv and *_MES_Probe1.csv (UTF-16 Hitachi exports, \"Measure Information\" block))"
+        "HbT channels are stored in a second SNIRF data block (/nirs/data2, same time vector); /nirs/data1 holds the other channels, because mne.io.read_raw_snirf reads only data1 and refuses HbT (dataset config hbt_separate_block: MNE read_raw_snirf reads data1 only and refuses HbT (fhbt); HbT kept losslessly in /nirs/data2)",
+        "hemoglobin values are in mM.mm (concentration x path length) as released (from the documented export convention of the software, not the dataset (https://github.com/hkwgc/open-potato (commit 06f4c58b9df9b30f58093c920136c62c880b572d) op/viewer/plot_view1.m:37; op/BlockFilter/FilterDef_MotionCheck.m:6 ; Sut)); SNIRF dataUnit left out because SNIRF/MNE have no such unit; channels.tsv units states it",
+        "probe wavelengths [695.0, 830.0] nm (hemoglobin-only source file) from stated by the data release (/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103/data/mendeley/c3sdcp2m5b/11_HBM_Probe1_Oxy.csv header (UTF-16, tab))"
       ],
       "events_stats": {
         "raw_rows": 10,
@@ -1189,11 +1258,37 @@
   "subjects": 21,
   "subjects_census": "unknown",
   "subjects_expected": 21,
+  "events_beyond_recording_ok": [],
   "hours": 2.847,
   "n_ok": 23,
   "n_fail": 0,
   "n_source_unusable": 0,
   "allow_failures": false,
   "rt_all": true,
-  "seconds": 8.6
+  "seconds": 32.6,
+  "facts": {
+    "wavelengths": {
+      "value": [
+        695,
+        830
+      ],
+      "confidence": "stated"
+    },
+    "hb_unit": {
+      "value": "mM*mm",
+      "confidence": "software-convention"
+    },
+    "sampling_frequency": {
+      "value": 10,
+      "confidence": "stated"
+    },
+    "device": {
+      "value": "Hitachi ETG-one (paper); exports are Hitachi ETG csv (File Version 6.07, Mode 3x5)",
+      "confidence": "paper"
+    },
+    "layout": {
+      "value": "3x5 probe, 8 sources + 7 detectors, 22 channels",
+      "confidence": "paper"
+    }
+  }
 }
