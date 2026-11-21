@@ -1,5 +1,5 @@
 {
-  "Name": "fNIRS functional connectivity in infants after white-noise exposure during sleep (Li et al. 2025)",
+  "Name": "Task-based dynamic functional connectivity in infants after exposure to regular white noise during natural sleep: An fNIRS study",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
@@ -26,5 +26,8 @@
     }
   ],
   "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1038/s41598-025-14774-7).",
-  "DatasetVersion": "1.0.2"
+  "DatasetVersion": "1.0.2",
+  "EthicsApprovals": [
+    "Ethics Committee of Xi’an People’s Hospital (Xi’an Fourth Hospital) (approval number KJLL-Z-K-2024047)"
+  ]
 }
