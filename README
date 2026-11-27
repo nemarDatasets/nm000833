@@ -1,6 +1,6 @@
 # fNIRS functional connectivity in infants after white-noise exposure during sleep (Li et al. 2025)
 
-Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
+NEMAR BIDS release of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). Please cite the original release.
 
 ## Original description (repository metadata, shortened)
 
@@ -53,7 +53,7 @@ Acquisition facts that the recording files do not state, with where each value c
 | Channel layout | 3x5 probe, 8 sources + 7 detectors, 22 channels | PMC12340116 | The panel consists of a total of 8 source probes and 7 receiving probes | paper |
 
 - Flag: Hemoglobin unit not stated by the release or its paper; the value comes from the device specification, a software convention or a test on the data (see Confidence), not from the dataset.
-- Hemoglobin values are in mM.mm (concentration change x optical path length), as released. SNIRF has no dataUnit for this, so the SNIRF files carry none and mne.io.read_raw_snirf reads the values unscaled; channels.tsv states mM.mm. To get a concentration change, divide by the path length (source-detector distance x DPF): Hitachi ETG Hb exports carry no unit line; the vendor convention (Hitachi POTATo platform + Hitachi-author papers) is mM*mm (concentration change x unknown optical path length). Magnitude is consistent (median |x| ~0.05-0.3) but cannot by itself separate mM*mm from uM. Not convertible to M without a path length. derived-from-data test (fu2, 5 Nov): mendeley_c3sdcp2m5b 11.mat (NIRS-KIT struct, system "HITACHI4000/7000 HB") oxyData vs 11_HBM_Probe1_Oxy.csv (Hitachi export) -> shape 4857x22 both, max|diff| = 0.0, median ratio 1.0: NIRS-KIT copies the Hitachi Hb values unscaled. Paper PMC12340116 states no unit..
+- Hemoglobin values are in mM.mm (concentration change x optical path length), as released. SNIRF has no dataUnit for this, so the SNIRF files carry none and mne.io.read_raw_snirf reads the values unscaled; channels.tsv states mM.mm. To get a concentration change, divide by the path length (source-detector distance x DPF): Hitachi ETG Hb exports carry no unit line; the vendor convention (Hitachi POTATo platform + Hitachi-author papers) is mM*mm (concentration change x unknown optical path length). Magnitude is consistent (median |x| ~0.05-0.3) but cannot by itself separate mM*mm from uM. Not convertible to M without a path length. derived-from-data test (fu2, 5 Nov): mendeley_c3sdcp2m5b 11.mat (NIRS-KIT struct, system "HITACHI4000/7000 HB") oxyData vs 11_HBM_Probe1_Oxy.csv (Hitachi export) -> shape 4857x22 both, max|diff| = 0.0, median ratio 1.0: NIRS-KIT copies the Hitachi Hb values unscaled. Paper PMC12340116 states no unit.
 - Wavelengths (nm): per-channel actual wavelengths in "Wave Length" line, e.g. CH1(702.1) CH1(826.5); paper agrees
 
 ## Known issues
