@@ -1,7 +1,9 @@
 # fNIRS functional connectivity in infants after white-noise exposure during sleep (Li et al. 2025)
 
 NEMAR BIDS release of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). Please cite the original release.
-
+## Dataset type: derivative
+- dataset_description.json says DatasetType "derivative" because the release holds oxygenated haemoglobin (HbO) and deoxygenated haemoglobin (HbR) concentration changes, not measured light intensities. The values are those of the release, unchanged.
+- Processing not described by the source: neither the repository record nor the files of the release say how these values were produced from the measured intensities. Source format as read by the converter: NIRS-KIT-style MATLAB structs.
 ## Original description (repository metadata, shortened)
 
 Task-based dynamic functional connectivity in infants after exposure to regular white noise during natural sleep. Raw data of fNIRS（ Some names are abbreviated, for example, 1-2 represents 0.01-0.02
