@@ -2,10 +2,10 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Task-based dynamic functional connectivity in infants after exposure to regular white noise during natural sleep: An fNIRS study",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from infants during natural sleep, used to study task-based dynamic functional connectivity after exposure to regular white noise. The data were acquired with a Hitachi ETG-one system (695 and 830 nm, 10 Hz) using a 3x5 probe with 22 channels. This copy contains 23 recordings from 21 infants, converted to BIDS-NIRS (SNIRF) from the public Mendeley Data release.",
-  "methods_description": "fNIRS signals were acquired with a multichannel Hitachi ETG-one system at two wavelengths (695 and 830 nm) and a 10 Hz sampling rate, using a 3x5 probe with 8 sources and 7 detectors (22 channels). Hemoglobin data (HbO, HbR, HbT) in mM*mm were converted to SNIRF without filtering or resampling.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from infants during natural sleep, acquired in a study of task-based functional connectivity after exposure to regular white noise. It is released as BIDS-NIRS (SNIRF) with oxygenated and deoxygenated haemoglobin concentration changes from 21 infants (23 recordings, about 2.8 hours in total). It is a conversion of a public Mendeley Data release and is associated with a Scientific Reports paper.",
+  "methods_description": "Signals were acquired with a Hitachi ETG-one multichannel fNIRS system at 695 and 830 nm with a 10 Hz sampling rate. A 3x5 probe layout with 8 sources and 7 detectors gave 22 channels. Haemoglobin changes are provided in mM·mm as released. Recordings were converted to SNIRF without filtering, resampling or cropping.",
   "license": "CC-BY-4.0",
-  "dataset_type": "raw",
+  "dataset_type": "derivative",
   "authors": {
     "李, 康慧": {}
   },
@@ -14,21 +14,19 @@
       "term": "fNIRS"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "functional connectivity"
     },
     {
       "term": "infants"
-    },
-    {
-      "term": "functional connectivity"
     },
     {
       "term": "white noise"
     },
     {
       "term": "natural sleep"
+    },
+    {
+      "term": "hemoglobin concentration"
     }
   ],
   "related_identifiers": [
@@ -72,7 +70,8 @@
     ".snirf",
     ".tsv",
     ".txt",
-    ".xlsx"
+    ".xlsx",
+    ".yml"
   ],
-  "source_hash": "83758bb0f876e819bdef77fbab20bbf888e380ad525c59028e0be803886c98f6"
+  "source_hash": "9f16cd3e85c0eb91c6801717275b0db80579583d0fac1ce9a129e0c434f72c92"
 }
