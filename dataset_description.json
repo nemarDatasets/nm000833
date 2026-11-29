@@ -20,7 +20,7 @@
       "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
       "Version": "518b640682",
       "CodeURL": "https://github.com/bruAristimunha/ieeg-discovery-agent/tree/fnirs-bids/scripts/fnirs_bids",
-      "Description": "Conversion of the public release to BIDS-NIRS for a private NEMAR copy"
+      "Description": "Conversion of the public release to BIDS-NIRS (SNIRF) for this NEMAR dataset"
     }
   ],
   "SourceDatasets": [
@@ -30,9 +30,9 @@
     }
   ],
   "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1038/s41598-025-14774-7).",
-  "DatasetVersion": "1.0.2",
+  "DatasetVersion": "1.0.6",
   "EthicsApprovals": [
     "Ethics Committee of Xi’an People’s Hospital (Xi’an Fourth Hospital) (approval number KJLL-Z-K-2024047)"
   ],
-  "Version": "1.0.5"
+  "Version": "1.0.6"
 }

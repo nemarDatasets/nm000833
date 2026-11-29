@@ -1,4 +1,6 @@
-# fNIRS functional connectivity in infants after white-noise exposure during sleep (Li et al. 2025)
+# Task-based dynamic functional connectivity in infants after exposure to regular white noise during natural sleep: An fNIRS study
+
+In short: fNIRS functional connectivity in infants after white-noise exposure during sleep (Li et al. 2025).
 
 NEMAR BIDS release of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). Please cite the original release.
 ## Dataset type: derivative
