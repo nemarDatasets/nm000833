@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Task-based dynamic functional connectivity in infants after exposure to regular white noise during natural sleep: An fNIRS study",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from infants during natural sleep, acquired in a study of task-based functional connectivity after exposure to regular white noise. The BIDS-NIRS (SNIRF) copy holds oxygenated and deoxygenated haemoglobin concentration changes from 21 infants (23 recordings, about 2.8 h in total) under a single white-noise task. The values are those of the public Mendeley Data release, converted unchanged. Note: 14 recordings also appear, as their 0.01-0.08 Hz band-pass versions, in Mendeley dataset ts9bgxht4z by the same depositor; the two copies should not be pooled as different infants.",
-  "methods_description": "Signals were acquired with a Hitachi ETG-one multichannel fNIRS system at two wavelengths (695 and 830 nm) and a 10 Hz sampling rate, using a 3x5 probe layout with 8 sources, 7 detectors and 22 channels. Haemoglobin concentration changes from NIRS-KIT-style MATLAB structs were converted to SNIRF 1.1 without filtering, resampling, cropping or rescaling.",
+  "description": "This dataset contains fNIRS recordings from infants during natural sleep after exposure to regular white noise, used to study task-based dynamic functional connectivity. It is a BIDS-NIRS (SNIRF) conversion of a public Mendeley Data release and holds oxygenated and deoxygenated haemoglobin concentration changes for 21 infants across 23 recordings (about 2.8 hours in total). Acquisition used a Hitachi ETG-one system with a 22-channel probe layout at 10 Hz.",
+  "methods_description": "fNIRS signals were acquired with a multichannel Hitachi ETG-one system (695 and 830 nm wavelengths, 10 Hz sampling rate) using a probe panel of 8 sources and 7 detectors (22 channels). Released HbO/HbR concentration-change data in NIRS-KIT-style MATLAB structs were converted unchanged to SNIRF, with events derived from marker columns.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -14,13 +14,7 @@
       "term": "fNIRS"
     },
     {
-      "term": "near-infrared spectroscopy"
-    },
-    {
       "term": "functional connectivity"
-    },
-    {
-      "term": "dynamic functional connectivity"
     },
     {
       "term": "infants"
@@ -30,9 +24,6 @@
     },
     {
       "term": "natural sleep"
-    },
-    {
-      "term": "sleep"
     },
     {
       "term": "hemoglobin concentration"
@@ -66,7 +57,7 @@
     "nirs"
   ],
   "sizes": [
-    "836 MB (620 files)"
+    "892 MB (643 files)"
   ],
   "formats": [
     ".csv",
@@ -82,5 +73,5 @@
     ".xlsx",
     ".yml"
   ],
-  "source_hash": "df97d75d429c191fe9fa8028a5f8bea566dd30cbf78bef85a4025591d59d7628"
+  "source_hash": "2a5b7086ee5d72a73baed7f55d388fc85065a522b4dc2bc904df783fca16dce5"
 }
