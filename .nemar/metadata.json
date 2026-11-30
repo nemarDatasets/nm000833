@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Task-based dynamic functional connectivity in infants after exposure to regular white noise during natural sleep: An fNIRS study",
-  "description": "This dataset contains fNIRS recordings from infants during natural sleep after exposure to regular white noise, used to study task-based dynamic functional connectivity. It is a BIDS-NIRS (SNIRF) conversion of a public Mendeley Data release and holds oxygenated and deoxygenated haemoglobin concentration changes for 21 infants across 23 recordings (about 2.8 hours in total). Acquisition used a Hitachi ETG-one system with a 22-channel probe layout at 10 Hz.",
-  "methods_description": "fNIRS signals were acquired with a multichannel Hitachi ETG-one system (695 and 830 nm wavelengths, 10 Hz sampling rate) using a probe panel of 8 sources and 7 detectors (22 channels). Released HbO/HbR concentration-change data in NIRS-KIT-style MATLAB structs were converted unchanged to SNIRF, with events derived from marker columns.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from infants during natural sleep after exposure to regular white noise, used to study task-based dynamic functional connectivity. It provides oxygenated and deoxygenated haemoglobin concentration changes from 21 infants (23 recordings, about 2.8 hours in total), converted to BIDS-NIRS (SNIRF) from the public Mendeley Data release.",
+  "methods_description": "Signals were acquired with a Hitachi ETG-one multichannel fNIRS system using two wavelengths (695 and 830 nm) at a 10 Hz sampling rate. The probe layout was a 3x5 grid with 8 sources and 7 detectors, giving 22 channels. Released HbO/HbR values were converted unchanged to SNIRF 1.1, and event markers became stimulus events.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -73,5 +73,5 @@
     ".xlsx",
     ".yml"
   ],
-  "source_hash": "2a5b7086ee5d72a73baed7f55d388fc85065a522b4dc2bc904df783fca16dce5"
+  "source_hash": "b23621f21217c0254be9fa37a64021ed1d85454d5ca0eaba79bdf683d378d0cc"
 }
