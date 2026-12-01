@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Task-based dynamic functional connectivity in infants after exposure to regular white noise during natural sleep: An fNIRS study",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from infants during natural sleep after exposure to regular white noise, used to study task-based dynamic functional connectivity. It provides oxygenated and deoxygenated haemoglobin concentration changes from 21 infants (23 recordings, about 2.8 hours in total), converted to BIDS-NIRS (SNIRF) from the public Mendeley Data release.",
-  "methods_description": "Signals were acquired with a Hitachi ETG-one multichannel fNIRS system using two wavelengths (695 and 830 nm) at a 10 Hz sampling rate. The probe layout was a 3x5 grid with 8 sources and 7 detectors, giving 22 channels. Released HbO/HbR values were converted unchanged to SNIRF 1.1, and event markers became stimulus events.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from infants during natural sleep after exposure to regular white noise. It provides oxygenated and deoxygenated haemoglobin concentration changes (21 subjects, 23 recordings, about 2.8 hours in total), converted to BIDS-NIRS (SNIRF) from a public Mendeley Data release. The data support analyses of task-based dynamic functional connectivity in the infant brain.",
+  "methods_description": "Signals were acquired with a Hitachi ETG-one multichannel fNIRS system at 695 and 830 nm and a 10 Hz sampling rate, using a 3x5 probe with 8 sources, 7 detectors and 22 channels. Recordings were made in infants during natural sleep with a white-noise task. The released HbO and HbR concentration changes were converted unchanged to SNIRF 1.1.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -64,7 +64,6 @@
     ".json",
     ".mat",
     ".md",
-    ".png",
     ".py",
     ".sh",
     ".snirf",
@@ -73,5 +72,5 @@
     ".xlsx",
     ".yml"
   ],
-  "source_hash": "b23621f21217c0254be9fa37a64021ed1d85454d5ca0eaba79bdf683d378d0cc"
+  "source_hash": "a0bcb88561a627eec9b0ae5efb44a08316374158dc72bfa6ef24efcc38532e66"
 }
