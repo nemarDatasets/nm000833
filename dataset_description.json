@@ -4,7 +4,7 @@
   "DatasetType": "derivative",
   "License": "CC-BY-4.0",
   "Authors": [
-    "李, 康慧"
+    "\u674e, \u5eb7\u6167"
   ],
   "ReferencesAndLinks": [
     "https://doi.org/10.17632/c3sdcp2m5b",
@@ -25,14 +25,15 @@
   ],
   "SourceDatasets": [
     {
-      "DOI": "doi:10.17632/c3sdcp2m5b",
-      "URL": "https://data.mendeley.com/datasets/c3sdcp2m5b"
+      "DOI": "10.17632/c3sdcp2m5b",
+      "URL": "https://data.mendeley.com/datasets/c3sdcp2m5b",
+      "Version": "1"
     }
   ],
   "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1038/s41598-025-14774-7).",
   "DatasetVersion": "1.0.8",
   "EthicsApprovals": [
-    "Ethics Committee of Xi’an People’s Hospital (Xi’an Fourth Hospital) (approval number KJLL-Z-K-2024047)"
+    "Ethics Committee of Xi\u2019an People\u2019s Hospital (Xi\u2019an Fourth Hospital) (approval number KJLL-Z-K-2024047)"
   ],
   "Version": "1.0.8"
 }
