@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Task-based dynamic functional connectivity in infants after exposure to regular white noise during natural sleep: An fNIRS study",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from infants during natural sleep after exposure to regular white noise. It provides oxygenated and deoxygenated haemoglobin concentration changes (21 subjects, 23 recordings, about 2.8 hours in total), converted to BIDS-NIRS (SNIRF) from a public Mendeley Data release. The data support analyses of task-based dynamic functional connectivity in the infant brain.",
-  "methods_description": "Signals were acquired with a Hitachi ETG-one multichannel fNIRS system at 695 and 830 nm and a 10 Hz sampling rate, using a 3x5 probe with 8 sources, 7 detectors and 22 channels. Recordings were made in infants during natural sleep with a white-noise task. The released HbO and HbR concentration changes were converted unchanged to SNIRF 1.1.",
+  "description": "This dataset contains task-based functional near-infrared spectroscopy (fNIRS) recordings from infants during natural sleep following exposure to regular white noise. It provides oxygenated and deoxygenated haemoglobin concentration changes from 21 infants (23 recordings, about 2.8 hours in total), converted to BIDS-NIRS (SNIRF). The data support analysis of task-based dynamic functional connectivity in the infant brain.",
+  "methods_description": "Signals were acquired with a Hitachi ETG-one multichannel fNIRS system using two wavelengths (695 and 830 nm) at a 10 Hz sampling rate. The 3x5 probe layout had 8 sources and 7 detectors, giving 22 channels. Released HbO and HbR values were converted unchanged to SNIRF 1.1.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -17,7 +17,10 @@
       "term": "functional connectivity"
     },
     {
-      "term": "infants"
+      "term": "Infant",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D007223"
     },
     {
       "term": "white noise"
@@ -26,7 +29,7 @@
       "term": "natural sleep"
     },
     {
-      "term": "hemoglobin concentration"
+      "term": "hemoglobin"
     }
   ],
   "related_identifiers": [
@@ -61,6 +64,7 @@
   ],
   "formats": [
     ".csv",
+    ".html",
     ".json",
     ".mat",
     ".md",
@@ -72,5 +76,5 @@
     ".xlsx",
     ".yml"
   ],
-  "source_hash": "a0bcb88561a627eec9b0ae5efb44a08316374158dc72bfa6ef24efcc38532e66"
+  "source_hash": "116086ec8f0c52051a4c6fcd68177bef38302476d3fa0aa02036ec330f7a15a8"
 }
