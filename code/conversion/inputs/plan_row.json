@@ -13,6 +13,6 @@
  "size_gb": "0.52",
  "n_files": "535",
  "bids_compliant": "no",
- "local_path": "/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103/data/mendeley/c3sdcp2m5b",
+ "local_path": "<PATH_TO_DATA>",
  "title": "Task-based dynamic functional connectivity in infants after exposure to regular white noise during natural sleep: An fNIRS study"
 }

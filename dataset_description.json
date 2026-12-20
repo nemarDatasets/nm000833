@@ -4,7 +4,7 @@
   "DatasetType": "derivative",
   "License": "CC-BY-4.0",
   "Authors": [
-    "\u674e, \u5eb7\u6167"
+    "李, 康慧"
   ],
   "ReferencesAndLinks": [
     "https://doi.org/10.17632/c3sdcp2m5b",
@@ -19,7 +19,7 @@
     {
       "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
       "Version": "518b640682",
-      "CodeURL": "https://github.com/bruAristimunha/ieeg-discovery-agent/tree/fnirs-bids/scripts/fnirs_bids",
+      "CodeURL": "https://github.com/nemarDatasets/nm000833/tree/main/code",
       "Description": "Conversion of the public release to BIDS-NIRS (SNIRF) for this NEMAR dataset"
     }
   ],
@@ -31,9 +31,9 @@
     }
   ],
   "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1038/s41598-025-14774-7).",
-  "DatasetVersion": "1.0.8",
+  "DatasetVersion": "1.0.9",
   "EthicsApprovals": [
-    "Ethics Committee of Xi\u2019an People\u2019s Hospital (Xi\u2019an Fourth Hospital) (approval number KJLL-Z-K-2024047)"
+    "Ethics Committee of Xi’an People’s Hospital (Xi’an Fourth Hospital) (approval number KJLL-Z-K-2024047)"
   ],
-  "Version": "1.0.8"
+  "Version": "1.0.9"
 }

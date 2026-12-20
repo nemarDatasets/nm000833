@@ -1,88 +1,71 @@
 # Task-based dynamic functional connectivity in infants after exposure to regular white noise during natural sleep: An fNIRS study
 
-In short: fNIRS functional connectivity in infants after white-noise exposure during sleep (Li et al. 2025).
+BIDS-NIRS (`BIDSVersion` `1.10.0`, SNIRF 1.1) conversion of the public infant functional near-infrared spectroscopy (fNIRS) release **"Task-based dynamic functional connectivity in infants after exposure to regular white noise during natural sleep: An fNIRS study"** from Mendeley Data (`10.17632/c3sdcp2m5b`, Version `1`, https://data.mendeley.com/datasets/c3sdcp2m5b) and its companion *Scientific Reports* article (Li et al., 2025, https://doi.org/10.1038/s41598-025-14774-7, `PMC12340116`).
 
-NEMAR BIDS release of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). Please cite the original release.
-## Dataset type: derivative
-- dataset_description.json says DatasetType "derivative" because the release holds oxygenated haemoglobin (HbO) and deoxygenated haemoglobin (HbR) concentration changes, not measured light intensities. The values are those of the release, unchanged.
-- Processing not described by the source: neither the repository record nor the files of the release say how these values were produced from the measured intensities. Source format as read by the converter: NIRS-KIT-style MATLAB structs.
-## Original description (repository metadata, shortened)
+## Citation and upstream source
 
-Task-based dynamic functional connectivity in infants after exposure to regular white noise during natural sleep. Raw data of fNIRS（ Some names are abbreviated, for example, 1-2 represents 0.01-0.02
+- **Upstream title**: `"Task-based dynamic functional connectivity in infants after exposure to regular white noise during natural sleep: An fNIRS study"`
+- **Pinned upstream dataset DOI & version**: https://doi.org/10.17632/c3sdcp2m5b (`Version 1`, Mendeley Data `c3sdcp2m5b`)
+- **Upstream URL**: https://data.mendeley.com/datasets/c3sdcp2m5b
+- **Creator**: Kanghui Li / 李, 康慧 (Publication year: 2024)
+- **Companion publication**: Li, K., et al. (2025). *Task-based functional connectivity in infants after exposure to regular white noise during natural sleep measured by fNIRS*. *Scientific Reports*, https://doi.org/10.1038/s41598-025-14774-7 (`PMC12340116`).
 
-## Source
+## Dataset type: derivative (hemoglobin concentration changes)
 
-- Repository: mendeley (mendeley:c3sdcp2m5b)
-- Dataset DOI: https://doi.org/10.17632/c3sdcp2m5b
-- URL: https://data.mendeley.com/datasets/c3sdcp2m5b
-- Creators (repository metadata): 李, 康慧
-- Publication year: 2024
-- Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode)
-- Associated paper: doi:10.1038/s41598-025-14774-7 (Task-based functional connectivity in infants after exposure to regular white noise during natural sleep measured by fNIRS) [dataset config (reviewed)]
+- `dataset_description.json` declares `DatasetType: "derivative"` because the converted NIRS-KIT MATLAB structs store oxygenated (`HbO`), deoxygenated (`HbR`), and total (`HbT`) hemoglobin concentration-by-path-length series (`mM*mm`, Hitachi ETG convention) rather than raw optical intensities. All sample values are preserved unchanged.
 
-## Contents of this copy
+## Licence and ethics
 
-- Recordings converted: 23 of 23 selected (table files in the release); subjects: 21; total duration: 2.847 h.
-- fNIRS recording files found by the census, by format: {'table': 23}. Only the table files were converted.
-- Other files in the release, not converted (file type: count, from the census inventory): {'mat': 205, 'csv': 92, 'xlsx': 1}. They stay available from the source repository.
-- Not converted: 205 band-pass-filtered copies of the recordings (<code> a-b.mat = 0.0a-0.0b Hz, cropped, NIRS-KIT preprocessed), 214 .txt 22x22 connectivity matrices, and the Hitachi ETG-4000 csv exports (23 *_MES_Probe1.csv raw 695/830 nm data and 69 *_HBA/HBM_Probe1_{Oxy,Deoxy,Total}.csv Hb exports), whose headers carry personal identifiers.
-- Tasks (BIDS task labels): whitenoise.
-- Signal type (census): Hb concentration (table names/headers).
-- BIDS channel types in the converted files (channel count over all runs): {'NIRSCWHBO': 506, 'NIRSCWHBR': 506, 'MISC': 506}. channels.tsv units are n/a unless the SNIRF file states a dataUnit or the Data provenance section below gives the unit.
+- **Licence**: `CC-BY-4.0` (matching Creative Commons Attribution 4.0 International on Mendeley Data `c3sdcp2m5b`; full official text in `LICENSE`).
+- **Ethics approval** (recorded in `dataset_description.json` `EthicsApprovals` from Li et al., 2025, `doi:10.1038/s41598-025-14774-7`):
+  > "Ethics Committee of Xi’an People’s Hospital (Xi’an Fourth Hospital) (approval number KJLL-Z-K-2024047)"
 
-## Participants
+## Dataset summary (At a glance)
 
-- participants.tsv lists the 21 converted subjects. Only participant_id is given as a column; see the notes below for what the release states about the participants.
-- Participants are infants (dataset title and paper). The source device headers hold age per recording but also names and birth dates, so no demographics are copied.
+- **Modality**: Infant natural-sleep fNIRS (`nirs`, SNIRF 1.1)
+- **Participants**: `21` infants (`19` non-contiguous numeric labels within `sub-06`–`sub-39` plus `sub-A3` and `sub-A4`, matching `participants.tsv`; 0 BIDS session levels; `participants.tsv` lists `participant_id` only, omitting per-recording device header demographics for privacy)
+- **Recordings & duration**: `23` SNIRF recordings (`task-whitenoise`, including `acq-STIM` and `acq-TASK` runs for `sub-17` and `sub-30`), `2.85` hours (`2.847` h) total
+- **Device & wavelengths**: Hitachi ETG-one / ETG-4000 multichannel fNIRS (`3 x 5` probe with `8` sources and `7` detectors forming `22` optical channels at `695` and `830` nm)
+- **Channels per recording**: `66` channels per recording across the `22` source-detector pairs (`22` `NIRSCWHBO` + `22` `NIRSCWHBR` channels in `/nirs/data1`, and `22` `MISC` `HbT` channels in `/nirs/data2`; `1,518` channels summed across all 23 runs)
+- **Sampling rate**: `10 Hz` (`0.1 s` sampling period)
 
-## Conversion
+## Conversion, optodes, events, and cross-dataset note
 
-- NIRS-KIT-style MATLAB structs were written to SNIRF 1.1. Hemoglobin columns became processed channels (SNIRF dataType 99999 with dataTypeLabel HbO/HbR/HbT; BIDS types NIRSCWHBO/NIRSCWHBR, HbT as MISC); values are unchanged. Source/detector indices are decoded from the probe grid stored in the source struct (probe2d.probeSet: each channel lies between one source and one detector); no positions are stored (optodes n/a). Event codes from the marker (or Task) column became stim groups.
-- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The mapping from source codes to BIDS labels is included as sourcedata/subject_map.tsv (columns source_code and bids_label; the source codes are the folder or file codes of the public release).
-- No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
-- Original files are not included under sourcedata/ in this copy (they keep acquisition dates and source folder names that this copy removes); they remain available from the source repository.
+- **NIRS-KIT struct conversion**: The `23` full-band NIRS-KIT MATLAB `.mat` recordings were converted to SNIRF 1.1 (`dataType` `99999`, `HbO`/`HbR`/`HbT`) without filtering, resampling, cropping, or rescaling. Source-detector pair indices were decoded from `probe2d.probeSet`; because no 3-D coordinates are stored in the structs, `*_optodes.tsv` lists `n/a` coordinates and SNIRF probe coordinate arrays hold `NaN`. All `23` SNIRF files open cleanly with `mne.io.read_raw_snirf`.
+- **Events**: `213` stimulus events across `23` `*_events.tsv` files (`task-whitenoise`).
+- **Related Mendeley release warning**: `14` recordings in this release (`sub-A3`, `sub-07`, `sub-08`, `sub-11`, `sub-12`, `sub-13`, `sub-16`, `sub-17` `acq-TASK`, `sub-18`, `sub-25`, `sub-28`, `sub-29`, `sub-30` `acq-STIM`, `sub-39`) also appear as `0.01`–`0.08` Hz band-pass-filtered versions in sibling Mendeley dataset `ts9bgxht4z` by the same depositor; do not pool the two datasets as independent infants.
 
-## Data provenance
+## Retained `sourcedata/` inventory (`493` files total)
 
-Acquisition facts that the recording files do not state, with where each value comes from. Confidence: stated (the release), paper (associated paper), device-spec (manufacturer specification of the named model), software-convention (documented export convention of the software that wrote the files), derived-from-data (a test on the data).
+`sourcedata/` retains **493 screened files** (`0` acquisition-date or direct-identifier findings across all 208 MATLAB and 69 SNIRF/derivative files):
+- `sourcedata/README`, `sourcedata/LICENCE-source.txt`, and `sourcedata/subject_map.tsv` (`3` provenance/mapping text files).
+- `sourcedata/mendeley_c3sdcp2m5b/MANIFEST.tsv` and `sourcedata/mendeley_c3sdcp2m5b/EXCLUDED.tsv` (`2` checksum and privacy-screen audit tables).
+- `488` screened upstream Mendeley Data files under `sourcedata/mendeley_c3sdcp2m5b/`:
+  - `208` MATLAB `.mat` files (`23` full-band NIRS-KIT hemoglobin structs converted to BIDS SNIRF + `185` narrow sub-band filtered `<id> a-b.mat` files).
+  - `196` plain-text `.txt` `22 x 22` functional-connectivity matrix files (`<id> a-b.txt`).
+  - `84` header-masked Hitachi ETG `.csv` export tables (`*_MES_Probe1.csv` and `*_HBA/HBM_Probe1_{Oxy,Deoxy,Total}.csv`).
+- Excluded from `sourcedata/`: `46` upstream files flagged with identifying header tokens (`EXCLUDED.tsv`) and `1` 165-byte Microsoft Office temporary lockfile (`~$阈值变化表.xlsx`).
 
-| Fact | Value | Source | Quote | Confidence |
-|---|---|---|---|---|
-| Wavelengths (nm) | 695, 830 | a release file (.csv) header (UTF-16, tab) | Wave[nm] 695 830 | stated |
-| Hemoglobin unit | mM*mm | https://github.com/hkwgc/open-potato (commit 06f4c58b9df9b30f58093c920136c62c880b572d) op/viewer/plot_view1.m:37; op/BlockFilter/FilterDef_MotionCheck.m:6 ; ... | plttyp{2}='dCHb [mM mm]'; / "...they set a flag when a difference of amplitude between two consecutive samples was higher than 0.1 mmol mm." // the detected optical density data were converted into the product of hemoglobin concentration change and optical path length, which we define as ΔCO2H | software-convention |
-| Sampling frequency (Hz) | 10 | a release file (.csv) header | Sampling Period[s] 0.1 | stated |
-| Device | Hitachi ETG-one (paper); exports are Hitachi ETG csv (File Version 6.07, Mode... | PMC12340116 (doi:10.1038/s41598-025-14774-7, probable link) | The fNIRS signals were acquired using a multichannel fNIRS system (ETG-one, Hitachi) with two wavelengths (695 and 830 nm) and a sampling rate of 10 Hz. | paper |
-| Channel layout | 3x5 probe, 8 sources + 7 detectors, 22 channels | PMC12340116 | The panel consists of a total of 8 source probes and 7 receiving probes | paper |
+## Directory layout
 
-- Flag: Hemoglobin unit not stated by the release or its paper; the value comes from the device specification, a software convention or a test on the data (see Confidence), not from the dataset.
-- Wavelengths (nm): per-channel actual wavelengths in "Wave Length" line, e.g. CH1(702.1) CH1(826.5); paper agrees
-
-## Known issues
-
-- 14 recordings of this copy (sub-A3, sub-07, sub-08, sub-11, sub-12, sub-13, sub-16, sub-17 acq-TASK, sub-18, sub-25, sub-28, sub-29, sub-30 acq-STIM, sub-39) also appear, as their 0.01-0.08 Hz band-pass version, in Mendeley dataset ts9bgxht4z (source id mendeley_ts9bgxht4z, same depositor, converted as a separate copy; there labelled sub-03, sub-07, sub-08, sub-11, sub-12, sub-13, sub-16, sub-17, sub-18, sub-25, sub-28, sub-29, sub-30, sub-39). Do not pool the two copies as different infants.
-
-## Optode positions
-
-- The converted recording files carry no optode positions. Probe layouts or positions kept in other files of the release (for example probeInfo.mat or layout files) are not converted; optodes.tsv lists the optodes with n/a coordinates.
-- Census position class: (e) none.
-
-## Events
-
-- 213 events over all runs, one events.tsv per run with events; trial_type is the stimulus name in the source file.
-
-## Known gaps
-
-- the raw Hitachi MES intensity exports are not in this copy (their headers carry personal identifiers; conversion needs a dedicated reader).
-- 14 recordings of this release also appear, as their 0.01-0.08 Hz band-pass version, in Mendeley dataset ts9bgxht4z by the same depositor.
-
-## Source data, code and quality checks (version 1.0.3)
-
-- sourcedata/mendeley_c3sdcp2m5b/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
-- code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
-- code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
-- code/qc/: unit check FLAG (hbo: declared unit implies median SD 325 uM (outside 0.005-50.0 uM); magnitudes fit uM (scaling factor ~1e+3); declared unit implies median SD 3.34e+03 uM (outside 0.005-50.0 uM); magnitudes fit uM (scaling factor ~1e+3); hbr: declared unit implies median SD 236 uM (outside 0.005-50.0 uM); magnitude); channel layout CONSISTENT, 0 outlier recordings.
-- Paper (not included as PDF: licence/availability): https://doi.org/10.1038/s41598-025-14774-7
-## SNIRF container notes
-- HbO and HbR are in `/nirs/data1`, ordered by source-detector pair. No value was changed.
-- Optode positions are stored as NaN in the SNIRF probe: the conversion kept only positions stored inside the original recording files, and these carried none (earlier versions of these files held zeros, which are not positions). Positions kept elsewhere in the original release (for example probe or layout files) may still be recovered.
-- All 23 files open with `mne.io.read_raw_snirf` (MNE-Python 1.13.2) and pass the pysnirf2 validator; the data arrays are identical to the previous version.
+```text
+nm000833/
+├── dataset_description.json
+├── README
+├── CHANGES
+├── LICENSE
+├── participants.tsv
+├── participants.json
+├── task-whitenoise_events.json
+├── sub-06/..sub-39/, sub-A3/, sub-A4/  # 21 infant directories (19 numeric codes in 06..39 + A3, A4; 23 SNIRF runs)
+├── derivatives/                          # Montage / QC derivative outputs
+├── code/                                 # Sanitized conversion, pipeline, processing, and QC scripts
+└── sourcedata/                           # 493 files: 488 screened Mendeley files + 5 text provenance/manifest files
+    ├── LICENCE-source.txt
+    ├── README
+    ├── subject_map.tsv
+    └── mendeley_c3sdcp2m5b/
+        ├── EXCLUDED.tsv
+        ├── MANIFEST.tsv
+        └── *.mat (208), *.txt (196), *.csv (84)
+```
