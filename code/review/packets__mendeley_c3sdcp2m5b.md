@@ -113,7 +113,7 @@
       "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
       "Version": "ca02b73ce3",
       "CodeURL": "https://github.com/bruAristimunha/ieeg-discovery-agent/tree/fnirs-bids/scripts/fnirs_bids",
-      "Description": "Conversion of the public release to BIDS-NIRS for a private NEMAR copy"
+      "Description": "Conversion of the public release to BIDS-NIRS for a NEMAR BIDS conversion"
     }
   ],
   "SourceDatasets": [
@@ -165,7 +165,7 @@ sub-A4
 ```
 # Task-based dynamic functional connectivity in infants after exposure to regular white noise during natural sleep: An fNIRS study
 
-Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
+NEMAR BIDS conversion of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
 
 ## Original description (repository metadata, shortened)
 

@@ -35,10 +35,10 @@ BIDS-NIRS (`BIDSVersion` `1.10.0`, SNIRF 1.1) conversion of the public infant fu
 - **Events**: `213` stimulus events across `23` `*_events.tsv` files (`task-whitenoise`).
 - **Related Mendeley release warning**: `14` recordings in this release (`sub-A3`, `sub-07`, `sub-08`, `sub-11`, `sub-12`, `sub-13`, `sub-16`, `sub-17` `acq-TASK`, `sub-18`, `sub-25`, `sub-28`, `sub-29`, `sub-30` `acq-STIM`, `sub-39`) also appear as `0.01`–`0.08` Hz band-pass-filtered versions in sibling Mendeley dataset `ts9bgxht4z` by the same depositor; do not pool the two datasets as independent infants.
 
-## Retained `sourcedata/` inventory (`493` files total)
+## Retained `sourcedata/` inventory (`492` files total)
 
-`sourcedata/` retains **493 screened files** (`0` acquisition-date or direct-identifier findings across all 208 MATLAB and 69 SNIRF/derivative files):
-- `sourcedata/README`, `sourcedata/LICENCE-source.txt`, and `sourcedata/subject_map.tsv` (`3` provenance/mapping text files).
+`sourcedata/` retains **492 screened files** (`0` acquisition-date or direct-identifier findings across all 208 MATLAB and 69 SNIRF/derivative files):
+- `sourcedata/README` and `sourcedata/LICENCE-source.txt` (`2` provenance/licence text files; no `subject_map.tsv` crosswalk is shipped).
 - `sourcedata/mendeley_c3sdcp2m5b/MANIFEST.tsv` and `sourcedata/mendeley_c3sdcp2m5b/EXCLUDED.tsv` (`2` checksum and privacy-screen audit tables).
 - `488` screened upstream Mendeley Data files under `sourcedata/mendeley_c3sdcp2m5b/`:
   - `208` MATLAB `.mat` files (`23` full-band NIRS-KIT hemoglobin structs converted to BIDS SNIRF + `185` narrow sub-band filtered `<id> a-b.mat` files).
@@ -57,13 +57,14 @@ nm000833/
 ├── participants.tsv
 ├── participants.json
 ├── task-whitenoise_events.json
-├── sub-06/..sub-39/, sub-A3/, sub-A4/  # 21 infant directories (19 numeric codes in 06..39 + A3, A4; 23 SNIRF runs)
-├── derivatives/                          # Montage / QC derivative outputs
-├── code/                                 # Sanitized conversion, pipeline, processing, and QC scripts
-└── sourcedata/                           # 493 files: 488 screened Mendeley files + 5 text provenance/manifest files
+├── sub-06/..sub-39/, sub-A3/, sub-A4/  # 21 infant directories (19 non-contiguous numeric codes in 06..39 + A3, A4)
+│   └── nirs/                           # 23 runs: *_nirs.snirf, *_nirs.json, *_channels.tsv, *_events.tsv, *_coordsystem.json, *_optodes.tsv
+├── derivatives/
+│   └── neuralreport/                   # dataset_description.json, README.md, summary.json, report.html
+├── code/                               # Sanitized conversion, pipeline, processing, and QC scripts
+└── sourcedata/                         # 492 files: 488 screened Mendeley files + 4 text provenance/manifest files
     ├── LICENCE-source.txt
     ├── README
-    ├── subject_map.tsv
     └── mendeley_c3sdcp2m5b/
         ├── EXCLUDED.tsv
         ├── MANIFEST.tsv

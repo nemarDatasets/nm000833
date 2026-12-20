@@ -30,7 +30,7 @@ for r in csv.DictReader(open(sys.argv[1]),delimiter='\t'):
             import json as _j
             t=_j.load(open(f"<PATH_TO_DATA>/{sys.argv[2]}/bids/dataset_description.json"))['Name'].replace(' (fNIRS)','')
         except Exception: pass
-        print((f"https://doi.org/{doi} " if doi else (row['url']+' '))+f"({row['repository']} {idp}, {t[:120]}; licence {row['licence']}: private copy, not for redistribution)")
+        print((f"https://doi.org/{doi} " if doi else (row['url']+' '))+f"({row['repository']} {idp}, {t[:120]}; licence {row['licence']}: BIDS conversion release)")
         print(idp); print(doi or idp); print(t[:60])
 PYP
 )

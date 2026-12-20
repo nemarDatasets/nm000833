@@ -6,8 +6,8 @@
 - **Upstream title**: `Task-based dynamic functional connectivity in infants after exposure to regular white noise during natural sleep: An fNIRS study`
 - **Creator**: Kanghui Li / 李, 康慧 (2024)
 - **Licence**: `CC-BY-4.0` (https://creativecommons.org/licenses/by/4.0/legalcode); see `sourcedata/LICENCE-source.txt`.
-- **Retained files in `sourcedata/` (`493` files total)**:
-  - `sourcedata/README`, `sourcedata/LICENCE-source.txt`, and `sourcedata/subject_map.tsv` (mapping upstream recording codes `6`–`39`, `A3`, `A4` to BIDS labels `sub-06`–`sub-39`, `sub-A3`, `sub-A4`).
+- **Retained files in `sourcedata/` (`492` files total)**:
+  - `sourcedata/README` and `sourcedata/LICENCE-source.txt`.
   - `sourcedata/mendeley_c3sdcp2m5b/MANIFEST.tsv` and `sourcedata/mendeley_c3sdcp2m5b/EXCLUDED.tsv` — SHA-256/MD5 checksums and privacy-screen audit log across the 535 upstream files.
   - `488` screened upstream data files in `sourcedata/mendeley_c3sdcp2m5b/` (`date_strings = 0`, 0 identifying tokens):
     1. `208` MATLAB `.mat` files (`23` full-band NIRS-KIT hemoglobin time-series structs converted into `sub-*/nirs/*.snirf`, plus `185` band-pass-filtered NIRS-KIT sub-band `.mat` files named `<id> a-b.mat` for `0.0a`–`0.0b` Hz).
