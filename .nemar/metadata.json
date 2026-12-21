@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Task-based dynamic functional connectivity in infants after exposure to regular white noise during natural sleep: An fNIRS study",
-  "description": "This dataset contains infant functional near-infrared spectroscopy (fNIRS) recordings acquired during natural sleep, used to study task-based dynamic functional connectivity after exposure to regular white noise. It comprises 23 recordings from 21 infants, measured with a Hitachi ETG multichannel system (22 channels, 695 and 830 nm, 10 Hz). The data are hemoglobin concentration changes (HbO, HbR, HbT) converted to BIDS-NIRS (SNIRF) from a Mendeley Data release, with stimulus events and retained source data.",
-  "methods_description": "Infant fNIRS was recorded during natural sleep with a Hitachi ETG-one/ETG-4000 system using a 3x5 probe (8 sources, 7 detectors, 22 channels) at 695 and 830 nm, sampled at 10 Hz. NIRS-KIT MATLAB structs of HbO, HbR and HbT concentration changes were converted unchanged to SNIRF 1.1, with events derived for the white noise task.",
+  "description": "Infant functional near-infrared spectroscopy (fNIRS) recordings acquired during natural sleep after exposure to regular white noise, used to study task-based dynamic functional connectivity. The BIDS-NIRS (SNIRF) conversion contains 23 recordings from 21 infants, acquired with a Hitachi ETG multichannel system (22 channels, 10 Hz). It holds HbO, HbR and HbT concentration changes and stimulus events.",
+  "methods_description": "Recordings used a Hitachi ETG-one/ETG-4000 system with a 3x5 probe (8 sources, 7 detectors, 22 channels, wavelengths 695 and 830 nm) sampled at 10 Hz during natural infant sleep with a white noise task. NIRS-KIT MATLAB hemoglobin structs were converted unchanged to SNIRF 1.1.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -14,10 +14,10 @@
       "term": "fNIRS"
     },
     {
-      "term": "infants"
+      "term": "functional connectivity"
     },
     {
-      "term": "functional connectivity"
+      "term": "infants"
     },
     {
       "term": "white noise"
@@ -26,7 +26,10 @@
       "term": "natural sleep"
     },
     {
-      "term": "hemoglobin"
+      "term": "hemoglobin concentration"
+    },
+    {
+      "term": "SNIRF"
     }
   ],
   "related_identifiers": [
@@ -72,5 +75,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "0e915f479577b7340de28c39848241fee17f93eb280c396087d4ce1bca28abe6"
+  "source_hash": "7f5736e0f6005b2c8dbfd3eb0092087d575fc3f63b83ac19a7bcda66ad482f05"
 }
