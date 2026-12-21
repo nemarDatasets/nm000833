@@ -1,1 +1,2 @@
-2026-11-05T12:31:19Z lane9 wave-2 rerun (Known issues README / rule-1 deposit); review+verify of the converted content unchanged: VERDICT: FIX / VERIFY: RESOLVED
+BIDS conversion and metadata verification summary: VERDICT=PASS / VERIFY=RESOLVED.
+Review notes: code/review/packets__mendeley_c3sdcp2m5b.md, code/review/verify__mendeley_c3sdcp2m5b.md

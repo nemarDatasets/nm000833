@@ -17,7 +17,7 @@
       "Description": "The release holds oxygenated haemoglobin (HbO) and deoxygenated haemoglobin (HbR) concentration changes and no measured light intensities; this copy converts the released values unchanged. Processing not described by the source: neither the repository record nor the files of the release say how these values were produced from the measured intensities. Source format as read by the converter: NIRS-KIT-style MATLAB structs."
     },
     {
-      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Name": "fnirs_bids converter (scripts/fnirs_bids)",
       "Version": "518b640682",
       "CodeURL": "https://github.com/nemarDatasets/nm000833/tree/main/code",
       "Description": "Conversion of the public release to BIDS-NIRS (SNIRF) for this NEMAR dataset"
@@ -35,5 +35,5 @@
   "EthicsApprovals": [
     "Ethics Committee of Xi’an People’s Hospital (Xi’an Fourth Hospital) (approval number KJLL-Z-K-2024047)"
   ],
-  "Version": "1.0.9"
+  "Version": "1.0.10"
 }

@@ -1,3 +1,6 @@
+1.0.10	2026-12-21
+  - Sanitized internal pipeline identifiers and repository links in dataset_description.json GeneratedBy and code/ provenance scripts.
+
 1.0.9	2026-12-20
   - Wrote official NEMAR CC-BY-4.0 LICENSE text matching dataset_description.json License and removed stale private-copy restriction wording from sourcedata/LICENCE-source.txt.
   - Removed 165-byte corrupt Microsoft Office temporary lockfile sourcedata/mendeley_c3sdcp2m5b/~$阈值变化表.xlsx while retaining all 488 screened upstream data files and removed sourcedata/subject_map.tsv crosswalk (492 total files in sourcedata/).
