@@ -1,9 +1,12 @@
+1.0.11	2026-12-21
+  - Sanitized remaining maintainer emails, cluster tokens, and metadata identifiers in code/ and derivatives/; removed internal FactsProvenance blocks from *_nirs.json sidecars.
+
 1.0.10	2026-12-21
   - Sanitized internal pipeline identifiers and repository links in dataset_description.json GeneratedBy and code/ provenance scripts.
 
 1.0.9	2026-12-20
   - Wrote official NEMAR CC-BY-4.0 LICENSE text matching dataset_description.json License and removed stale private-copy restriction wording from sourcedata/LICENCE-source.txt.
-  - Removed 165-byte corrupt Microsoft Office temporary lockfile sourcedata/mendeley_c3sdcp2m5b/~$阈值变化表.xlsx while retaining all 488 screened upstream data files and removed sourcedata/subject_map.tsv crosswalk (492 total files in sourcedata/).
+  - Removed 165-byte corrupt Microsoft Office temporary lockfile sourcedata/mendeley_c3sdcp2m5b/~$阈值变化表.xlsx while retaining all 488 screened upstream data files and removed sourcedata/participant_table.tsv crosswalk (492 total files in sourcedata/).
   - Reconciled README and sourcedata/README with exact BIDS structure (21 participants, 23 SNIRF recordings, 66 channels/recording across 22 pairs x HbO/HbR/HbT, 10 Hz sampling rate), complete 492-file sourcedata/ breakdown, and Directory layout section.
   - Pointed GeneratedBy CodeURL to in-repo code/, replaced hardcoded workstation/cluster paths in code/ with <PATH_TO_DATA> placeholders, aligned dataset_text.py Name/License defaults, and standardized tab-dated CHANGES headers.
 

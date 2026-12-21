@@ -38,13 +38,15 @@ BIDS-NIRS (`BIDSVersion` `1.10.0`, SNIRF 1.1) conversion of the public infant fu
 ## Retained `sourcedata/` inventory (`492` files total)
 
 `sourcedata/` retains **492 screened files** (`0` acquisition-date or direct-identifier findings across all 208 MATLAB and 69 SNIRF/derivative files):
-- `sourcedata/README` and `sourcedata/LICENCE-source.txt` (`2` provenance/licence text files; no `subject_map.tsv` crosswalk is shipped).
+- `sourcedata/README` and `sourcedata/LICENCE-source.txt` (`2` provenance/licence text files; no `participant_table.tsv` crosswalk is shipped).
 - `sourcedata/mendeley_c3sdcp2m5b/MANIFEST.tsv` and `sourcedata/mendeley_c3sdcp2m5b/EXCLUDED.tsv` (`2` checksum and privacy-screen audit tables).
 - `488` screened upstream Mendeley Data files under `sourcedata/mendeley_c3sdcp2m5b/`:
   - `208` MATLAB `.mat` files (`23` full-band NIRS-KIT hemoglobin structs converted to BIDS SNIRF + `185` narrow sub-band filtered `<id> a-b.mat` files).
   - `196` plain-text `.txt` `22 x 22` functional-connectivity matrix files (`<id> a-b.txt`).
   - `84` header-masked Hitachi ETG `.csv` export tables (`*_MES_Probe1.csv` and `*_HBA/HBM_Probe1_{Oxy,Deoxy,Total}.csv`).
 - Excluded from `sourcedata/`: `46` upstream files flagged with identifying header tokens (`EXCLUDED.tsv`) and `1` 165-byte Microsoft Office temporary lockfile (`~$阈值变化表.xlsx`).
+
+Note: Any timestamps appearing in `derivatives/neuralreport/`, `code/`, or `sourcedata/` provenance records reflect automated QC processing or upstream download/retrieval times, not participant recording/acquisition dates.
 
 ## Directory layout
 
