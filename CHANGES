@@ -1,4 +1,5 @@
 1.0.11	2026-12-21
+  - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
   - Sanitized remaining maintainer emails, cluster tokens, and metadata identifiers in code/ and derivatives/; removed internal FactsProvenance blocks from *_nirs.json sidecars.
 
 1.0.10	2026-12-21

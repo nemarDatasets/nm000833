@@ -1,5 +1,7 @@
 # Task-based dynamic functional connectivity in infants after exposure to regular white noise during natural sleep: An fNIRS study
 
+The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25. Statements below about sourcedata/ describe earlier versions.
+
 BIDS-NIRS (`BIDSVersion` `1.10.0`, SNIRF 1.1) conversion of the public infant functional near-infrared spectroscopy (fNIRS) release **"Task-based dynamic functional connectivity in infants after exposure to regular white noise during natural sleep: An fNIRS study"** from Mendeley Data (`10.17632/c3sdcp2m5b`, Version `1`, https://data.mendeley.com/datasets/c3sdcp2m5b) and its companion *Scientific Reports* article (Li et al., 2025, https://doi.org/10.1038/s41598-025-14774-7, `PMC12340116`).
 
 ## Citation and upstream source
