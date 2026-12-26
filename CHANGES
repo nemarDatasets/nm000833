@@ -1,3 +1,9 @@
+1.0.13	2026-12-26
+  - derivatives/neuralreport/: replaced the placeholder report with a computed quality report covering all 23 recordings.
+  - participants.json: corrected the description of participant_id; every label keeps the code used in the public source file names.
+  - code/README: removed references to plots, a configuration file and source files that are not in this copy.
+  - No recording, channel or event file changed.
+
 1.0.12	2026-12-26
   - README: replaced the outdated sourcedata/ inventory with a scope section matching the files present, and corrected the directory layout and the number of events files (22).
   - EthicsApprovals and README now quote the ethics approval sentence of the companion article verbatim.
