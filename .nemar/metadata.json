@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Task-based dynamic functional connectivity in infants after exposure to regular white noise during natural sleep: An fNIRS study",
-  "description": "Infant functional near-infrared spectroscopy (fNIRS) recordings acquired during natural sleep after exposure to regular white noise, used to study task-based dynamic functional connectivity. The BIDS-NIRS (SNIRF) conversion covers 23 recordings from 21 infants, with oxygenated, deoxygenated and total hemoglobin concentration changes at 10 Hz across 22 optical channels. Stimulus events are included for most runs.",
-  "methods_description": "Data were recorded with a Hitachi ETG-one/ETG-4000 multichannel fNIRS system using a 3x5 probe (8 sources, 7 detectors, 22 channels) at 695 and 830 nm with a 10 Hz sampling rate, during natural infant sleep. NIRS-KIT MATLAB structs containing HbO, HbR and HbT were converted unchanged to SNIRF 1.1.",
+  "description": "Infant functional near-infrared spectroscopy (fNIRS) recordings acquired during natural sleep after exposure to regular white noise, used to study task-based dynamic functional connectivity. The dataset contains hemoglobin concentration changes (HbO, HbR, HbT) from 21 infants, recorded with a Hitachi ETG system using 22 channels at 10 Hz. It is a BIDS-NIRS (SNIRF) conversion of a public Mendeley Data release.",
+  "methods_description": "Hitachi ETG-one/ETG-4000 fNIRS with a 3x5 probe (8 sources, 7 detectors, 22 channels, wavelengths 695 and 830 nm) sampled at 10 Hz during natural infant sleep with white noise stimulation. NIRS-KIT MATLAB structs of HbO, HbR and HbT were converted unchanged to SNIRF 1.1.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -14,17 +14,13 @@
       "term": "fNIRS"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "functional connectivity"
     },
     {
       "term": "Infant",
       "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
       "value_uri": "http://id.nlm.nih.gov/mesh/D007223"
-    },
-    {
-      "term": "functional connectivity"
     },
     {
       "term": "white noise"
@@ -77,5 +73,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "ddb3cf570143dde8e1976420cb56f3b5aedcccdb33d530e7266a230aa47b8751"
+  "source_hash": "bfc853915f3d0fb0348885f4c40c8e9086698523498162deb95901eee86c6d67"
 }
