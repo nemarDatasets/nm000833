@@ -42,7 +42,6 @@ BIDS-NIRS (`BIDSVersion` `1.10.0`, SNIRF 1.1) conversion of the public infant fu
 
 - **Converted**: the `23` full-band NIRS-KIT hemoglobin `.mat` recordings of the Mendeley Data release.
 - **Not converted and not included**: seven further files that share the name `A4.mat` in other folders of the release, the release's narrow sub-band filtered `<id> a-b.mat` files, its `22 x 22` functional-connectivity matrices (`.txt`), and its Hitachi ETG `.csv` export tables. Obtain these from https://data.mendeley.com/datasets/c3sdcp2m5b.
-- `code/conversion/run.sh` re-runs the conversion; it needs the Mendeley Data files downloaded separately into `sourcedata/mendeley_c3sdcp2m5b/`. The per-dataset converter configuration file is not shipped, so a re-run uses the converter defaults and may not reproduce this copy exactly.
 
 Note: Any timestamps appearing in `derivatives/neuralreport/` or `code/` provenance records reflect automated QC processing or upstream download/retrieval times, not participant recording/acquisition dates.
 
