@@ -1,10 +1,10 @@
 # Task-based dynamic functional connectivity in infants after exposure to regular white noise during natural sleep: An fNIRS study
 
-The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25. Statements below about sourcedata/ describe earlier versions.
+The original source files are not part of this NEMAR copy (`sourcedata/` was removed on 2026-12-25); they remain available from the Mendeley Data record cited below.
 
 BIDS-NIRS (`BIDSVersion` `1.10.0`, SNIRF 1.1) conversion of the public infant functional near-infrared spectroscopy (fNIRS) release **"Task-based dynamic functional connectivity in infants after exposure to regular white noise during natural sleep: An fNIRS study"** from Mendeley Data (`10.17632/c3sdcp2m5b`, Version `1`, https://data.mendeley.com/datasets/c3sdcp2m5b) and its companion *Scientific Reports* article (Li et al., 2025, https://doi.org/10.1038/s41598-025-14774-7, `PMC12340116`).
 
-## Citation and upstream source
+## Source
 
 - **Upstream title**: `"Task-based dynamic functional connectivity in infants after exposure to regular white noise during natural sleep: An fNIRS study"`
 - **Pinned upstream dataset DOI & version**: https://doi.org/10.17632/c3sdcp2m5b (`Version 1`, Mendeley Data `c3sdcp2m5b`)
@@ -20,7 +20,7 @@ BIDS-NIRS (`BIDSVersion` `1.10.0`, SNIRF 1.1) conversion of the public infant fu
 
 - **Licence**: `CC-BY-4.0` (matching Creative Commons Attribution 4.0 International on Mendeley Data `c3sdcp2m5b`; full official text in `LICENSE`).
 - **Ethics approval** (recorded in `dataset_description.json` `EthicsApprovals` from Li et al., 2025, `doi:10.1038/s41598-025-14774-7`):
-  > "Ethics Committee of Xi’an People’s Hospital (Xi’an Fourth Hospital) (approval number KJLL-Z-K-2024047)"
+  > "The protocol was approved by the Ethics Committee of Xi’an People’s Hospital (Xi’an Fourth Hospital) and the ethical approval number was KJLL-Z-K-2024047."
 
 ## Dataset summary (At a glance)
 
@@ -34,21 +34,17 @@ BIDS-NIRS (`BIDSVersion` `1.10.0`, SNIRF 1.1) conversion of the public infant fu
 ## Conversion, optodes, events, and cross-dataset note
 
 - **NIRS-KIT struct conversion**: The `23` full-band NIRS-KIT MATLAB `.mat` recordings were converted to SNIRF 1.1 (`dataType` `99999`, `HbO`/`HbR`/`HbT`) without filtering, resampling, cropping, or rescaling. Source-detector pair indices were decoded from `probe2d.probeSet`; because no 3-D coordinates are stored in the structs, `*_optodes.tsv` lists `n/a` coordinates and SNIRF probe coordinate arrays hold `NaN`. All `23` SNIRF files open cleanly with `mne.io.read_raw_snirf`.
-- **Events**: `213` stimulus events across `23` `*_events.tsv` files (`task-whitenoise`).
+- **Events**: `213` stimulus events across `22` `*_events.tsv` files. The source stores one marker code only, so every `trial_type` is `1`. The `sub-30` recording without an `acq` label has no markers in the source and therefore no `events.tsv`.
+- **`acq` labels**: `acq-TASK` (`sub-17`) and `acq-STIM` (`sub-30`) keep the suffixes of the upstream file names; the source does not explain them.
 - **Related Mendeley release warning**: `14` recordings in this release (`sub-A3`, `sub-07`, `sub-08`, `sub-11`, `sub-12`, `sub-13`, `sub-16`, `sub-17` `acq-TASK`, `sub-18`, `sub-25`, `sub-28`, `sub-29`, `sub-30` `acq-STIM`, `sub-39`) also appear as `0.01`–`0.08` Hz band-pass-filtered versions in sibling Mendeley dataset `ts9bgxht4z` by the same depositor; do not pool the two datasets as independent infants.
 
-## Retained `sourcedata/` inventory (`492` files total)
+## Scope of the conversion
 
-`sourcedata/` retains **492 screened files** (`0` acquisition-date or direct-identifier findings across all 208 MATLAB and 69 SNIRF/derivative files):
-- `sourcedata/README` and `sourcedata/LICENCE-source.txt` (`2` provenance/licence text files; no `participant_table.tsv` crosswalk is shipped).
-- `sourcedata/mendeley_c3sdcp2m5b/MANIFEST.tsv` and `sourcedata/mendeley_c3sdcp2m5b/EXCLUDED.tsv` (`2` checksum and privacy-screen audit tables).
-- `488` screened upstream Mendeley Data files under `sourcedata/mendeley_c3sdcp2m5b/`:
-  - `208` MATLAB `.mat` files (`23` full-band NIRS-KIT hemoglobin structs converted to BIDS SNIRF + `185` narrow sub-band filtered `<id> a-b.mat` files).
-  - `196` plain-text `.txt` `22 x 22` functional-connectivity matrix files (`<id> a-b.txt`).
-  - `84` header-masked Hitachi ETG `.csv` export tables (`*_MES_Probe1.csv` and `*_HBA/HBM_Probe1_{Oxy,Deoxy,Total}.csv`).
-- Excluded from `sourcedata/`: `46` upstream files flagged with identifying header tokens (`EXCLUDED.tsv`) and `1` 165-byte Microsoft Office temporary lockfile (`~$阈值变化表.xlsx`).
+- **Converted**: the `23` full-band NIRS-KIT hemoglobin `.mat` recordings of the Mendeley Data release.
+- **Not converted and not included**: seven further files that share the name `A4.mat` in other folders of the release, the release's narrow sub-band filtered `<id> a-b.mat` files, its `22 x 22` functional-connectivity matrices (`.txt`), and its Hitachi ETG `.csv` export tables. Obtain these from https://data.mendeley.com/datasets/c3sdcp2m5b.
+- `code/conversion/run.sh` re-runs the conversion; it needs the Mendeley Data files downloaded separately into `sourcedata/mendeley_c3sdcp2m5b/`. The per-dataset converter configuration file is not shipped, so a re-run uses the converter defaults and may not reproduce this copy exactly.
 
-Note: Any timestamps appearing in `derivatives/neuralreport/`, `code/`, or `sourcedata/` provenance records reflect automated QC processing or upstream download/retrieval times, not participant recording/acquisition dates.
+Note: Any timestamps appearing in `derivatives/neuralreport/` or `code/` provenance records reflect automated QC processing or upstream download/retrieval times, not participant recording/acquisition dates.
 
 ## Directory layout
 
@@ -65,12 +61,5 @@ nm000833/
 │   └── nirs/                           # 23 runs: *_nirs.snirf, *_nirs.json, *_channels.tsv, *_events.tsv, *_coordsystem.json, *_optodes.tsv
 ├── derivatives/
 │   └── neuralreport/                   # dataset_description.json, README.md, summary.json, report.html
-├── code/                               # Sanitized conversion, pipeline, processing, and QC scripts
-└── sourcedata/                         # 492 files: 488 screened Mendeley files + 4 text provenance/manifest files
-    ├── LICENCE-source.txt
-    ├── README
-    └── mendeley_c3sdcp2m5b/
-        ├── EXCLUDED.tsv
-        ├── MANIFEST.tsv
-        └── *.mat (208), *.txt (196), *.csv (84)
+└── code/                               # Conversion, pipeline, processing, and QC scripts
 ```

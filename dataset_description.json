@@ -31,9 +31,9 @@
     }
   ],
   "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1038/s41598-025-14774-7).",
-  "DatasetVersion": "1.0.9",
+  "DatasetVersion": "1.0.12",
   "EthicsApprovals": [
-    "Ethics Committee of Xi’an People’s Hospital (Xi’an Fourth Hospital) (approval number KJLL-Z-K-2024047)"
+    "The protocol was approved by the Ethics Committee of Xi’an People’s Hospital (Xi’an Fourth Hospital) and the ethical approval number was KJLL-Z-K-2024047."
   ],
-  "Version": "1.0.11"
+  "Version": "1.0.12"
 }

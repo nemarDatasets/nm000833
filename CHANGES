@@ -1,3 +1,9 @@
+1.0.12	2026-12-26
+  - README: replaced the outdated sourcedata/ inventory with a scope section matching the files present, and corrected the directory layout and the number of events files (22).
+  - EthicsApprovals and README now quote the ethics approval sentence of the companion article verbatim.
+  - code/: removed a personal contact address and stated that the source files must be downloaded separately to re-run the conversion.
+  - No recording, channel or event file changed.
+
 1.0.11	2026-12-21
   - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
   - Sanitized remaining maintainer emails, cluster tokens, and metadata identifiers in code/ and derivatives/; removed internal FactsProvenance blocks from *_nirs.json sidecars.
