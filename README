@@ -25,7 +25,7 @@ BIDS-NIRS (`BIDSVersion` `1.10.0`, SNIRF 1.1) conversion of the public infant fu
 ## Dataset summary (At a glance)
 
 - **Modality**: Infant natural-sleep fNIRS (`nirs`, SNIRF 1.1)
-- **Participants**: `21` infants (`19` non-contiguous numeric labels within `sub-06`–`sub-39` plus `sub-A3` and `sub-A4`, matching `participants.tsv`; 0 BIDS session levels; `participants.tsv` lists `participant_id` only, omitting per-recording device header demographics for privacy)
+- **Participants**: `21` infants (`19` non-contiguous numeric labels within `sub-06`–`sub-39` plus `sub-A3` and `sub-A4`, matching `participants.tsv`; 0 BIDS session levels; `participants.tsv` lists `participant_id` only)
 - **Recordings & duration**: `23` SNIRF recordings (`task-whitenoise`, including `acq-STIM` and `acq-TASK` runs for `sub-17` and `sub-30`), `2.85` hours (`2.847` h) total
 - **Device & wavelengths**: Hitachi ETG-one / ETG-4000 multichannel fNIRS (`3 x 5` probe with `8` sources and `7` detectors forming `22` optical channels at `695` and `830` nm)
 - **Channels per recording**: `66` channels per recording across the `22` source-detector pairs (`22` `NIRSCWHBO` + `22` `NIRSCWHBR` channels in `/nirs/data1`, and `22` `MISC` `HbT` channels in `/nirs/data2`; `1,518` channels summed across all 23 runs)
