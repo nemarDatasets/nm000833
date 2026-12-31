@@ -35,5 +35,6 @@
   "EthicsApprovals": [
     "The protocol was approved by the Ethics Committee of Xi’an People’s Hospital (Xi’an Fourth Hospital) and the ethical approval number was KJLL-Z-K-2024047."
   ],
-  "Version": "1.0.13"
+  "Version": "1.0.13",
+  "DatasetDOI": "10.82901/nemar.nm000833"
 }
